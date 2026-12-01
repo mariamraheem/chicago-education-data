@@ -1,0 +1,49 @@
+check,expected,actual,ok
+CPS total enrollment 2025-26,313936.0,313936.0,True
+Illinois total enrollment 2025-26,1819118.0,1819118.0,True
+CPS total enrollment 2024-25,323047.0,323047.0,True
+Illinois total enrollment 2024-25,1848560.0,1848560.0,True
+CPS low-income students 2025-26,218496.0,218496.0,True
+Illinois low-income students 2025-26,864402.0,864402.0,True
+CPS low-income students 2024-25,238309.0,238309.0,True
+CPS low-income % 2025-26,69.6,69.6,True
+Illinois low-income % 2025-26,47.5,47.5,True
+CPS IEP students 2025-26,52532.0,52532.0,True
+Illinois IEP students 2025-26,304563.0,304563.0,True
+CPS IEP % 2025-26,16.7,16.7,True
+CPS Former EL % 2025-26,6.8,6.8,True
+Illinois Former EL % 2025-26,6.2,6.2,True
+CPS EL students 2025-26,87873.0,87873.0,True
+Illinois EL students 2025-26,318654.0,318654.0,True
+CPS EL students 2024-25,91285.0,91285.0,True
+CPS EL % 2025-26,28.0,28.0,True
+Illinois EL % 2019-20,12.5,12.5,True
+Illinois EL % 2020-21,12.9,12.9,True
+Illinois EL % 2021-22,13.7,13.7,True
+Illinois EL % 2022-23,14.6,14.6,True
+Illinois EL % 2023-24,16.4,16.4,True
+Illinois EL % 2024-25,17.5,17.5,True
+Illinois EL % 2025-26,17.5,17.5,True
+CPS EL % 2020-21,20.4,20.4,True
+CPS EL % 2021-22,21.6,21.6,True
+CPS EL % 2022-23,22.9,22.9,True
+CPS EL % 2023-24,26.0,26.0,True
+CPS EL % 2024-25,28.3,28.3,True
+CPS EL % 2025-26,28.0,28.0,True
+CPS total enrollment 2025-26,313936.0,313936.0,True
+Illinois total enrollment 2025-26,1819118.0,1819118.0,True
+Remainder of Illinois EL 2025-26,230781.0,230781.0,True
+NAEP Chicago grade 4 math 2024 (brief fig 1),223.0,223.363087264493,True
+NAEP Chicago grade 8 reading 2024 (brief fig 1),255.0,254.814671805368,True
+NAEP Chicago grade 4 math % proficient 2024,24.0,24.0,True
+"Former EL ELA all grades, CPS",78.8,78.8,True
+"Former EL ELA all grades, Illinois",77.7,77.7,True
+CPS ELA proficiency 2025-26 (website),44.6,44.6,True
+CPS Math proficiency 2025-26 (website),28.6,28.6,True
+CPS Science proficiency 2025-26 (website),37.3,37.3,True
+"CPS share of grades 9-12 taking an AP exam, 2025-26 (%)",28.1,28.1,True
+"Illinois share of grades 9-12 taking an AP exam, 2025-26 (%)",24.6,24.6,True
+CPS 9th-grade On-Track 2025-26,83.6,83.6,True
+CPS 4-year graduation 2025-26,83.0,83.0,True
+CPS 5-year graduation 2025-26,84.7,84.7,True
+"CPS chronic absenteeism 2025-26 (website, about 38%)",38.0,38.8,True

@@ -1,0 +1,6 @@
+item,reason,source
+NAEP 2026 results,NAEP was administered in early 2026 and the results are not published yet (searches found no release; one source says early 2027). Files keep 2024 as the latest year. Add 2026 by rerunning once the API returns it.,https://nces.ed.gov/nationsreportcard/
+'Never EL' series in s2_32_33_el_vs_former_el.csv,"ISBE publishes proficiency for EL and Former EL only. Never EL can be backed out of the all-students rate using enrollment shares, but that is an estimate, so it was left out.",
+"Elementary On-Track (slides 16-25: overall, by race, other groups, 6th-8th grade On-Track by EL status)",Elementary/middle-grade On-Track is not in the Illinois Report Card (only 9th grade On-Track is) and not in any repo dataset. Needs CPS's school-level On-Track file or the UChicago To&Through data (https://toandthrough.uchicago.edu).,CPS / To&Through
+SAT slides (24-32),"ACT replaced the SAT as Illinois's grade 11 test in 2024-25 and ILRC's SAT sheet stops at 2023-24, so there is no SAT for the 2026 report. Not built; keep ACT as the HS assessment story.",
+Chronic absenteeism by grade before 2023-24,ILRC only reports absenteeism by grade from 2023-24 and no other repo dataset has it (enrollment/ is enrollment counts only). Needs CPS's school-level attendance/absenteeism by grade (CPS Data Portal) or ISBE's older by-grade files.,CPS / ISBE
