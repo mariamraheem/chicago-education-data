@@ -23,3 +23,4 @@ naep/data/raw/*.part
 state_of_cps/sy2026/outputs/_cache/
 
 state_of_cps/sy2026/outputs/_cache/
+yrbs/data/clean/yrbs_microdata_1991_2025.parquet
