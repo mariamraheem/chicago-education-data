@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-02T19:19:55Z",
+ "checked_at": "2026-12-03T11:05:34Z",
  "files": {
   "budget/data/clean/_column_report.csv": {
    "bytes": 28135,
@@ -507,6 +507,20 @@
    "rows": 2451,
    "sha256": "01af9305fdb45c803687a9ec6f1368fbc67c9f8e91d1280ab3cc97231163e93b"
   },
+  "enrollment/data/clean/enrollment_network_race_aggregates_12022026.csv": {
+   "bytes": 184591,
+   "columns": [
+    "Year",
+    "Network",
+    "Total",
+    "Race",
+    "No",
+    "Pct",
+    "Race_clean"
+   ],
+   "rows": 2451,
+   "sha256": "01af9305fdb45c803687a9ec6f1368fbc67c9f8e91d1280ab3cc97231163e93b"
+  },
   "enrollment/data/clean/enrollment_race_aggregates_08182026.csv": {
    "bytes": 2245,
    "columns": [
@@ -538,6 +552,16 @@
    "sha256": "22f8815605c9d2641bf005404a682676c748649fd4e7fdcf4fb58621bf72aae0"
   },
   "enrollment/data/clean/enrollment_race_aggregates_11012026.csv": {
+   "bytes": 2291,
+   "columns": [
+    "Race",
+    "Count",
+    "Year"
+   ],
+   "rows": 82,
+   "sha256": "abdb5c72b9ef94e909bc7e5e9f79566be815063e173290d8539094f6d59a8f43"
+  },
+  "enrollment/data/clean/enrollment_race_aggregates_12022026.csv": {
    "bytes": 2291,
    "columns": [
     "Race",
@@ -873,8 +897,9 @@
    "sha256": "10128cd19a346910b55d7d4731c7ee8765d24068e56f70461954c67863d9a95e"
   },
   "yrbs/data/clean/yrbs_microdata_1991_2025.parquet": {
-   "bytes": 14388575,
-   "sha256": "85953ff3c36356bfe3173d6dc367b08745284218959cf275cf85963f27776de3"
+   "bytes": 265,
+   "lfs_pointer": true,
+   "sha256": "c04f2daecedd789a39ea8fbe1cb84a4a8d406b913adae18efd42957373831119"
   },
   "yrbs/data/clean/yrbs_microdata_chicago.csv": {
    "bytes": 13455888,
