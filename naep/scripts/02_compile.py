@@ -1,7 +1,7 @@
 """
 Compile the raw NAEP API pulls into tidy tables.
 
-Reads every naep/data/raw/naep_*.json written by 01_scrape.py and writes:
+Reads every raw naep/data/raw/naep_*.json written by 01_scrape.py and writes:
   - naep_scores_long.csv: one row per year x jurisdiction x subject x grade x student group
   - naep_scores_wide.csv: same layout as the hand-built NAEP_Compiled_Wide.xlsx
     (Year, Jurisdiction, Subject, Grade, then one column per student group),
@@ -14,7 +14,11 @@ at the end of the run, but is left out of the wide file.
 Scores the API marks as not displayable (reporting standards not met) are left
 blank -- never filled in.
 
-Inputs:  naep/data/raw/naep_*.json
+Skipped on purpose: naep_pct_proficient_*.json. Those are the cached "% at or above
+Proficient" pulls the State of CPS script reads (a different statistic and layout),
+so they are not scale scores and don't belong in these tables.
+
+Inputs:  naep/data/raw/naep_*.json  (except naep_pct_proficient_*.json)
 Outputs: naep/data/clean/naep_scores_long.csv, naep/data/clean/naep_scores_wide.csv
 Run:     python naep/scripts/02_compile.py
 """
@@ -34,6 +38,9 @@ RAW_DIR = REPO_ROOT / "naep" / "data" / "raw"
 CLEAN_DIR = REPO_ROOT / "naep" / "data" / "clean"
 LONG_OUT = CLEAN_DIR / "naep_scores_long.csv"
 WIDE_OUT = CLEAN_DIR / "naep_scores_wide.csv"
+
+# raw files that are not scale-score pulls from 01_scrape.py (see docstring)
+SKIP_RAW_FILES_CONTAINING = "pct_proficient"
 
 # fields we need in every API result row. the docs only promise "value" and
 # "varValue", so check these up front instead of finding out from a column of NaNs.
@@ -122,14 +129,19 @@ def group_name(variable: str, label: str) -> tuple[str, bool]:
 
 # ---- Steps --------------------------------------------------------------------
 
-def load_raw(juris: dict) -> pd.DataFrame:
-    """Read every raw JSON file into one long table."""
-    files = sorted(RAW_DIR.glob("naep_*.json"))
+def list_raw_files() -> list[Path]:
+    """Scale-score pulls written by 01_scrape.py (the % proficient caches are skipped)."""
+    files = sorted(f for f in RAW_DIR.glob("naep_*.json")
+                   if SKIP_RAW_FILES_CONTAINING not in f.name)
     if not files:
         raise SystemExit(f"no raw files in {RAW_DIR} -- run 01_scrape.py first")
+    return files
 
+
+def load_raw(juris: dict) -> pd.DataFrame:
+    """Read every raw JSON file into one long table."""
     records = []
-    for f in files:
+    for f in list_raw_files():
         d = json.loads(f.read_text())
         rows = d.get("result", [])
         if not rows:

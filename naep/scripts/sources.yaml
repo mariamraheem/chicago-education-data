@@ -1,0 +1,1080 @@
+sources:
+- slug: 5essentials_survey
+  name: 5Essentials Survey
+  kind: scrape
+  base_url: https://www.5-essentials.org/cps/5e/{year}/
+  download_path: ''
+  description: 'UChicago Impact 5Essentials Survey results for CPS. Placeholders:
+    {year}, {cps_school_id} (per-school measures/all/ pages — not summary/, which
+    silently omits every supplemental measure). {year} is the school-year START year;
+    5E keys report instances by the spring administration year, so the handler fetches
+    /cps/5e/{year+1}/ (SY2024-25 → /cps/5e/2025/) and derives each record''s school
+    year from the payload''s survey.list — never from the run label.
+
+    The public 5Essentials site renders scores via JS, but the Django template embeds
+    the full dataset inline in a `<script id="app_data" data-data>` tag so hydration
+    can run offline. The custom handler reads that attribute directly — no Playwright,
+    no proxy — then makes a second pass over the per-measure `$measure-items` endpoint
+    for question-level response distributions.
+
+    '
+  is_enabled: true
+  recipe_version: 5
+  recipe:
+    steps: []
+    placeholders:
+    - year
+    - cps_school_id
+    target_models:
+    - five_essentials.FiveEssentialsResult
+    - five_essentials.FiveEssentialsSubscale
+    - five_essentials.FiveEssentialsMeasure
+    - five_essentials.FiveEssentialsItem
+    custom_handler: apps.five_essentials.handler.FiveEssentialsHandler
+    recipe_version: 5
+- slug: 5essentials_survey_state
+  name: 5Essentials Survey (state charters)
+  kind: scrape
+  base_url: https://www.5-essentials.org/illinois/5e/{year}/
+  download_path: ''
+  description: 'UChicago Impact 5Essentials Survey for Illinois state-authorized (non-CPS)
+    charter schools. These schools publish under /illinois/ keyed by RCDTS, not /cps/
+    keyed by CPS id, so the standard 5essentials_survey source skips them (it is cps_school_id-keyed
+    and therefore is_cps_managed-only). Same payload shape and same FiveEssentialsHandler
+    — only the URL scope (illinois) and per-school key (isbe_rcdts) differ. non_cps_only
+    narrows the target set to the state charters so CPS schools are not double-scraped
+    from /illinois/.
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    steps: []
+    non_cps_only: true
+    placeholders:
+    - year
+    - isbe_rcdts
+    target_models:
+    - five_essentials.FiveEssentialsResult
+    - five_essentials.FiveEssentialsSubscale
+    - five_essentials.FiveEssentialsMeasure
+    - five_essentials.FiveEssentialsItem
+    custom_handler: apps.five_essentials.handler.FiveEssentialsHandler
+    recipe_version: 1
+- slug: cps_accountability_sqrp
+  name: CPS · SQRP Accountability Ratings (legacy archive)
+  kind: download
+  base_url: https://www.cps.edu/about/district-data/metrics/accountability-reports/
+  download_path: ''
+  description: 'School Quality Rating Policy archive — paused after COVID and formally
+    rescinded in SY2023-24. Each year is a separate ``.xls`` (BIFF) file with four
+    sheets (Elem / HS / Combo / Option) sharing the same column shape; ``extract_xlsx
+    sheets: all`` fans out across them. Years before SY2017-18 fall under the historic
+    floor and are dropped at write time, so only the three most recent SQRP files
+    survive into the warehouse.
+
+    '
+  is_enabled: true
+  recipe_version: 2
+  recipe:
+    steps:
+    - url: https://www.cps.edu/about/district-data/metrics/accountability-reports/
+      type: fetch
+      method: HEAD
+    placeholders: []
+    target_models:
+    - accountability.AccountabilityMetric
+    recipe_version: 2
+- slug: cps_assessment_act
+  name: CPS · ACT (SY2024-25 onward)
+  kind: download
+  base_url: https://docs.google.com/spreadsheets/d/15_fWapR5njVjJRQr0DtEd_bGEmKvCkF0/export?format=xlsx
+  download_path: ''
+  description: 'Illinois replaced the SAT with the ACT for the Grade-11 state assessment
+    beginning SY2024-25, so the SAT/PSAT file stops at SY2023-24. CPS publishes ACT
+    (and PreACT 9/10) State-Performance-Level proficiency in a Google Sheet; the ``Data``
+    tab carries a two-row title above a row-3 header keyed by ``School Code``. This
+    recipe keeps the Grade-11 ACT, All-Students rows (``Category == "ALL"`` and ``Test
+    Name`` starting ``"ACT "``) and pivots the proficiency-distribution columns to
+    long format under ``family = ACT``. Subgroup and PreACT 9/10 breakdowns are a
+    tracked follow-on.
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    steps:
+    - url: https://docs.google.com/spreadsheets/d/15_fWapR5njVjJRQr0DtEd_bGEmKvCkF0/export?format=xlsx
+      type: fetch
+    - type: extract_xlsx
+      pivot:
+        columns:
+        - '%At or Above Proficient'
+        - '%Proficient'
+        - '%Approaching Proficient'
+        - '%Below Proficient'
+        value_name: value_numeric
+        key_columns:
+        - School Year
+        - Test Name
+        - '#Tested'
+        variable_name: metric_code
+      sheet: Data
+      field_map:
+        '#Tested': value_denominator
+        Test Name: subject
+        '%Proficient': pct_proficient
+        School Year: school_year
+        '%Below Proficient': pct_below_proficient
+        '%Approaching Proficient': pct_approaching_proficient
+        '%At or Above Proficient': pct_at_or_above_proficient
+      header_row: 3
+      row_filter:
+      - column: Category
+        equals: ALL
+      - in:
+        - ACT ELA
+        - ACT MATH
+        - ACT SCIENCE
+        column: Test Name
+      extra_fields:
+        grade:
+          literal: '11'
+        family:
+          literal: ACT
+        subgroup_code:
+          literal: ALL
+      target_model: assessment.AssessmentMetric
+      data_starts_at: 4
+      school_id_column: School Code
+    - type: transform
+      field: subject
+      transform: act_subject_from_test
+    - type: transform
+      field: school_year
+      to_field: school_year_start
+      transform: cps_dash_year_to_start_int
+    - type: transform
+      field: school_year_start
+      to_field: school_year
+      transform: cps_school_year_label_from_start_int
+    - type: transform
+      field: value_denominator
+      transform: cps_int_or_null
+    - type: transform
+      field: value_numeric
+      transform: cps_decimal_or_null
+    placeholders: []
+    target_models:
+    - assessment.AssessmentMetric
+    recipe_version: 1
+- slug: cps_assessment_iar_parcc
+  name: CPS · IAR/PARCC archive (2015–2024)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/assessment-reports/iar-parcc_2015to2024_schoollevel.xlsx
+  download_path: ''
+  description: 'Multi-year IAR / PARCC archive published on cps.edu/about/district-data/.
+    One xlsx with two parallel sheets (ELA + Math) covering ~10 school years × ~600
+    schools. Year column carries the SY end-year; the pipeline converts it to the
+    canonical school_year_start (start year). Only ingests mean_scale_score — proficiency
+    % (pct_met_or_exceeded etc.) is deliberately excluded for regular grade 3-8 ELA/Math
+    since isbe_iar_download already covers it for SY2021-22 onward; replace_iar_with_isbe
+    previously deleted this source''s overlapping proficiency rows for that reason.
+    Scale scores land per individual grade (3-8), not the "Combined Grades 3-8" rollup
+    — CPS leaves that row''s scale score blank since scale scores aren''t vertically
+    equated across grades. value_denominator carries each grade''s tested-student
+    count so a future weighted average across grades is possible without re-scraping.
+    Algebra I (the accelerated EOC exam some 7th-12th graders take instead of grade-level
+    math) is the one exception: it DOES ingest pct_met_or_exceeded, because no ISBE
+    source covers Algebra I at all — there''s no overlap risk for that subject the
+    way there is for regular grade 3-8 Mathematics.
+
+    '
+  is_enabled: true
+  recipe_version: 5
+  recipe:
+    steps:
+    - url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/assessment-reports/iar-parcc_2015to2024_schoollevel.xlsx
+      type: fetch
+    - type: extract_xlsx
+      pivot:
+        columns:
+        - Overall ELA Mean Scale Score
+        value_name: value_numeric
+        key_columns:
+        - Year
+        - Test Name
+        - '# Students Tested'
+        variable_name: metric_code
+      sheet: IAR-PARCC ELA Results
+      field_map:
+        Year: school_year_start
+        Test Name: test_name
+        '# Students Tested': value_denominator
+        Overall ELA Mean Scale Score: mean_scale_score
+      header_row: 1
+      extra_fields:
+        family:
+          literal: IAR
+      target_model: assessment.AssessmentMetric
+      data_starts_at: 3
+      school_id_column: School ID
+      header_merge_mode: group_prefix
+      header_merge_rows: 2
+    - type: extract_xlsx
+      pivot:
+        columns:
+        - Overall Math Mean Scale Score
+        value_name: value_numeric
+        key_columns:
+        - Year
+        - Test Name
+        - '# Students Tested'
+        variable_name: metric_code
+      sheet: IAR-PARCC Math Results
+      field_map:
+        Year: school_year_start
+        Test Name: test_name
+        '# Students Tested': value_denominator
+        Overall Math Mean Scale Score: mean_scale_score
+      header_row: 1
+      extra_fields:
+        family:
+          literal: IAR
+      target_model: assessment.AssessmentMetric
+      data_starts_at: 3
+      school_id_column: School ID
+      header_merge_mode: group_prefix
+      header_merge_rows: 2
+    - type: extract_xlsx
+      pivot:
+        columns:
+        - Math Overall Performance Levels % Met or Exceeded
+        value_name: value_numeric
+        key_columns:
+        - Year
+        - Test Name
+        - '# Students Tested'
+        variable_name: metric_code
+      sheet: IAR-PARCC Math Results
+      field_map:
+        Year: school_year_start
+        Test Name: test_name
+        '# Students Tested': value_denominator
+        Math Overall Performance Levels % Met or Exceeded: pct_met_or_exceeded
+      header_row: 1
+      row_filter:
+      - column: Test Name
+        startswith: Algebra I
+      extra_fields:
+        family:
+          literal: IAR
+      target_model: assessment.AssessmentMetric
+      data_starts_at: 3
+      school_id_column: School ID
+      header_merge_mode: group_prefix
+      header_merge_rows: 2
+    - type: transform
+      field: school_year_start
+      transform: cps_end_year_to_start_int
+    - type: transform
+      field: school_year_start
+      to_field: school_year
+      transform: cps_school_year_label_from_start_int
+    - type: transform
+      field: test_name
+      to_field: grade
+      transform: cps_grade_from_iar_test_name
+    - type: transform
+      field: test_name
+      to_field: subject
+      transform: cps_subject_from_iar_test_name
+    - type: transform
+      field: value_numeric
+      transform: cps_decimal_or_null
+    - type: transform
+      field: value_denominator
+      transform: cps_int_or_null
+    placeholders: []
+    target_models:
+    - assessment.AssessmentMetric
+    recipe_version: 5
+- slug: cps_assessment_isa
+  name: CPS · Illinois Science Assessment (2016–2019)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/assessment-reports/isa-2016-2019-schoollevel.xls
+  download_path: ''
+  description: 'Illinois Science Assessment archive (SY2016-17 → SY2018-19). Published
+    as a legacy ``.xls`` (BIFF) file; ``extract_xlsx`` dispatches to xlrd when the
+    body''s magic bytes are ``D0 CF 11 E0``. Pre-2017 rows are dropped at the historic-floor
+    boundary; only SY2017-18 and SY2018-19 survive into the warehouse.
+
+    '
+  is_enabled: true
+  recipe_version: 2
+  recipe:
+    steps:
+    - url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/assessment-reports/isa-2016-2019-schoollevel.xls
+      type: fetch
+    - type: extract_xlsx
+      pivot:
+        columns:
+        - Overall Mean Scale Score
+        - '% Proficient'
+        - '% Not Proficient'
+        value_name: value_numeric
+        key_columns:
+        - Year
+        - Grade Level or Test
+        variable_name: metric_code
+      sheet: ISA Results
+      field_map:
+        Year: school_year_start
+        '% Proficient': pct_proficient
+        '% Not Proficient': pct_not_proficient
+        '# Students Tested': value_denominator
+        Grade Level or Test: grade
+        Overall Mean Scale Score: mean_scale_score
+      header_row: 2
+      extra_fields:
+        family:
+          literal: ISA
+        subject:
+          literal: Science
+      target_model: assessment.AssessmentMetric
+      data_starts_at: 3
+      school_id_column: School ID
+    - type: transform
+      field: school_year_start
+      transform: cps_end_year_to_start_int
+    - type: transform
+      field: school_year_start
+      to_field: school_year
+      transform: cps_school_year_label_from_start_int
+    placeholders: []
+    target_models:
+    - assessment.AssessmentMetric
+    recipe_version: 2
+- slug: cps_assessment_psat_sat
+  name: CPS · PSAT/SAT (SY2017-18 → SY2023-24)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/assessment-reports/assessment_psatsat_schoollevel_2024.xlsx
+  download_path: ''
+  description: 'Multi-year PSAT 9 / PSAT 10 / SAT school-level results published in
+    a single xlsx (Spring 2018 through Spring 2024; SY2019-20 cancelled by ISBE; SY2020-21
+    PSAT cancelled). The ``Test`` column carries every variant; the recipe lifts that
+    into ``subject`` and derives ``family`` (PSAT vs SAT). ``School Year`` is parsed
+    from the ``"YYYY-YYYY"`` cell to populate the canonical ``school_year_start``
+    / ``school_year``.
+
+    '
+  is_enabled: true
+  recipe_version: 2
+  recipe:
+    steps:
+    - url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/assessment-reports/assessment_psatsat_schoollevel_2024.xlsx
+      type: fetch
+    - type: extract_xlsx
+      pivot:
+        columns:
+        - Average Composite Score
+        - Average EBRW Score
+        - Average Math Score
+        - '% Meeting College Readiness Benchmark'
+        value_name: value_numeric
+        key_columns:
+        - School Year
+        - Test
+        variable_name: metric_code
+      sheet: Metric Data
+      field_map:
+        Test: subject
+        '# Students': value_denominator
+        School Year: school_year
+        Average EBRW Score: mean_ebrw_score
+        Average Math Score: mean_math_score
+        Average Composite Score: mean_composite_score
+        '% Meeting College Readiness Benchmark': pct_meeting_college_ready_benchmark
+      header_row: 1
+      target_model: assessment.AssessmentMetric
+      data_starts_at: 2
+      school_id_column: School ID
+    - type: transform
+      field: school_year
+      to_field: school_year_start
+      transform: cps_dash_year_to_start_int
+    - type: transform
+      field: school_year_start
+      to_field: school_year
+      transform: cps_school_year_label_from_start_int
+    - type: transform
+      field: subject
+      to_field: family
+      transform: family_from_psat_sat_test
+    - type: transform
+      field: value_numeric
+      transform: cps_decimal_or_null
+    placeholders: []
+    target_models:
+    - assessment.AssessmentMetric
+    recipe_version: 2
+- slug: cps_college_enrollment
+  name: CPS · College Enrollment & Persistence (Class of 2010–2023)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_collenrollpersist_schoollevel_2024.xlsx
+  download_path: ''
+  description: 'CPS-published college enrollment and persistence data for graduating
+    classes 2010–2023. One xlsx with one row per school; class year labels appear
+    at roughly 5-column intervals. The handler pivots wide→long and emits one PostsecondaryMetric
+    per (school, class year, metric).
+
+    Run: make manage ARGS="bulk_load --source cps_college_enrollment"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.PostsecondaryMetric
+    custom_handler: apps.postsecondary.handlers.CpsCollegeEnrollmentHandler
+    recipe_version: 1
+- slug: cps_college_enrollment_2025
+  name: CPS · College Enrollment & Persistence – Combined 2025 (School + District)
+  kind: download
+  base_url: https://docs.google.com/spreadsheets/d/1Uft4JXyw5l_hrlo9NDsF68Xi7L0eV19o/export?format=xlsx
+  download_path: ''
+  description: 'CPS combined college enrollment and persistence file for graduating
+    Classes 2020–2024, exported from the public Google Sheets published on the CPS
+    metrics page. Adds Class of 2024 enrollment (SY2023-24) and Class of 2023 persistence
+    (SY2022-23) — matching the To & Through (UChicago) data, which also sources from
+    the National Student Clearinghouse. School-level Category=''ALL'' rows go to PostsecondaryMetric;
+    district rows (with demographic breakdowns) go to GraduationDistrictRate.
+
+    Run: make manage ARGS="bulk_load --source cps_college_enrollment_2025"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.PostsecondaryMetric
+    - postsecondary.GraduationDistrictRate
+    custom_handler: apps.postsecondary.handlers.CpsCollegeEnrollment2025Handler
+    recipe_version: 1
+- slug: cps_college_enrollment_citywide
+  name: CPS · College Enrollment & Persistence – Citywide (District Aggregate)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_collenrollpersist_citywide_2024.xlsx
+  download_path: ''
+  description: 'Official CPS district-wide college enrollment and persistence rates
+    from the CPS citywide xlsx file. Covers graduating classes 2010–2023 (school years
+    SY2009-10 through SY2022-23). Both ''college_enrollment_pct'' and ''college_persistence_pct''
+    are written to GraduationDistrictRate with full demographic breakdowns (Gender,
+    Race/Ethnicity, IEP, ELL, Econ Disadvantaged).
+
+    Run: make manage ARGS="bulk_load --source cps_college_enrollment_citywide"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.GraduationDistrictRate
+    custom_handler: apps.postsecondary.handlers.CpsCollegeEnrollmentCitywideHandler
+    recipe_version: 1
+- slug: cps_demographics_lepiep
+  name: CPS · Demographics — LEP/IEP/Econ Disadv
+  kind: download
+  base_url: https://www.cps.edu/about/district-data/demographics/
+  download_path: ''
+  description: 'LEP / IEP / Economically-Disadvantaged 20th-day counts per school.
+    Each year ships as its own xlsx with file-suffix changes (``_forweb`` / ``_final``
+    / ``_finalv2``) so per-year pages carry the literal URL. The Schools sheet repeats
+    ``N`` / ``%`` sub-headers under merged group labels, so the pages merge both header
+    rows with ``header_merge_mode: group_prefix`` and pivot the seven value columns
+    to long format under stable metric codes (``total_membership``, ``el_count``/``el_pct``,
+    ``iep_count``/``iep_pct``, ``econ_disadvantaged_count``/``econ_disadvantaged_pct``;
+    percents stay as published 0-1 fractions). Group names drift per year — "Students
+    with Disabilities" (SY2024-25+), "Diverse Learners" (SY2023-24), "SpED" (SY2022-23)
+    — but all map to the same codes. The SY2023-24 file leads with a data-revision
+    note row that pushes the header down one row; the SY2022-23 file uses the older
+    ``_lepsped_`` naming (Bilingual / SpED / Free/Reduced Lunch groups) with the same
+    Schools-sheet column positions. Per-year DataSourcePages backfill SY2022-23 →
+    SY2025-26.
+
+    '
+  is_enabled: true
+  recipe_version: 4
+  recipe:
+    steps:
+    - url: https://www.cps.edu/about/district-data/demographics/
+      type: fetch
+      method: HEAD
+    placeholders: []
+    target_models:
+    - demographics.DemographicsMetric
+    recipe_version: 4
+- slug: cps_demographics_membership_20thday
+  name: CPS · 20th-day Membership
+  kind: download
+  base_url: https://www.cps.edu/about/district-data/demographics/
+  download_path: ''
+  description: 'Official 20th-day enrollment / membership broken out by grade (PE,
+    PK, K, 1–12, Special Ed). Pivoted to long format: one row per (school, grade)
+    with ``value_numeric`` = enrollment count. The SY2023-24 file leads with a data-revision
+    note row (header on row 3); SY2022-23 uses the older end-year naming and a "Data"
+    sheet. Per-year DataSourcePages backfill SY2022-23 → SY2025-26.
+
+    '
+  is_enabled: true
+  recipe_version: 3
+  recipe:
+    steps:
+    - url: https://www.cps.edu/about/district-data/demographics/
+      type: fetch
+      method: HEAD
+    placeholders: []
+    target_models:
+    - demographics.DemographicsMetric
+    recipe_version: 3
+- slug: cps_demographics_race_ethnicity
+  name: CPS · Demographics — Race / Ethnicity
+  kind: download
+  base_url: https://www.cps.edu/about/district-data/demographics/
+  download_path: ''
+  description: 'Race/ethnicity 20th-day membership per school (White, Black/African
+    American, Latinx, Asian, Native American/Alaskan, Hawaiian/Pacific Islander, Multiracial).
+    Wide-format with ``No`` / ``Pct`` pairs per category. The SY2023-24 file leads
+    with a data-revision note row (header on row 3); SY2022-23 uses the older end-year
+    file naming. Per-year DataSourcePages backfill SY2022-23 → SY2025-26.
+
+    '
+  is_enabled: true
+  recipe_version: 3
+  recipe:
+    steps:
+    - url: https://www.cps.edu/about/district-data/demographics/
+      type: fetch
+      method: HEAD
+    placeholders: []
+    target_models:
+    - demographics.DemographicsMetric
+    recipe_version: 3
+- slug: cps_eccc_citywide
+  name: CPS · Early College & Career Credentials – Citywide (District Aggregate)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_eccc_citywide_2024.xlsx
+  download_path: ''
+  description: 'Official CPS district-wide Early College and Career Credentials (ECCC)
+    rates from the CPS citywide xlsx file. Covers SY2014–SY2024 (school_year_start
+    2013–2023). Stores ''Students Earning Any ECCC'' for all demographic cuts into
+    GraduationDistrictRate with metric_code=''eccc_pct''.
+
+    Run: make manage ARGS="bulk_load --source cps_eccc_citywide"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.GraduationDistrictRate
+    custom_handler: apps.postsecondary.handlers.CpsEcccCitywideHandler
+    recipe_version: 1
+- slug: cps_eccc_school_level
+  name: CPS · Early College & Career Credentials – School Level
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_eccc_schoollevel_2024.xlsx
+  download_path: ''
+  description: 'Per-school Early College and Career Credentials (ECCC) rates from
+    the CPS school-level xlsx. One sheet per year (SY2014–SY2024). Stores ''% Students
+    Earning Any ECCC'' into PostsecondaryMetric with metric_code=''eccc_pct''. Used
+    as historical fallback on the ECCC sparkline for years not yet covered by CPS
+    profile page scraping.
+
+    Run: make manage ARGS="bulk_load --source cps_eccc_school_level"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.PostsecondaryMetric
+    custom_handler: apps.postsecondary.handlers.CpsEcccSchoolLevelHandler
+    recipe_version: 1
+- slug: cps_graduation_rate
+  name: CPS · Adjusted Cohort Graduation Rates (2017–2024)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_cohortgraduationdropoutadjusted_schoollevel_2017to2024.xlsx
+  download_path: ''
+  description: 'CPS-published 4-year and 5-year adjusted cohort graduation rates for
+    report years 2017–2024. One xlsx with two data sheets (5-yr and 4-yr); each sheet
+    has one row per school with year columns. The handler pivots both sheets and emits
+    one PostsecondaryMetric per (school, report year, metric).
+
+    Run: make manage ARGS="bulk_load --source cps_graduation_rate"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.PostsecondaryMetric
+    custom_handler: apps.postsecondary.handlers.CpsGraduationRateHandler
+    recipe_version: 1
+- slug: cps_graduation_rate_citywide
+  name: CPS · Adjusted Cohort Graduation Rates – Citywide (District Aggregate)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_cohortgraduationdropoutadjusted_citywide_2017to2024.xlsx
+  download_path: ''
+  description: 'Official CPS district-wide (citywide) 4-year and 5-year adjusted cohort
+    graduation rates from the ''All'' row of the CPS citywide xlsx and legacy xls
+    files. Covers report years 2011–2024 (SY2010-11 through SY2023-24), split across
+    two source files downloaded by the handler. Writes directly to GraduationDistrictRate
+    — no school FK. Used as the reference line on graduation rate sparklines for all
+    high schools.
+
+    Run: make manage ARGS="bulk_load --source cps_graduation_rate_citywide"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.GraduationDistrictRate
+    custom_handler: apps.postsecondary.handlers.CpsGraduationRateCitywideHandler
+    recipe_version: 1
+- slug: cps_graduation_rate_legacy
+  name: CPS · Adjusted Cohort Graduation Rates – Legacy (2011–2019)
+  kind: download
+  base_url: https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_cohortgraduationdropoutadjusted_schoollevel_2011to2019.xls
+  download_path: ''
+  description: 'CPS-published 4-year and 5-year adjusted cohort graduation rates using
+    the 2015-method, covering report years 2011–2016 (school years SY2010-11 through
+    SY2015-16). Old .xls format; requires xlrd. Sheet index 1 = 5-yr rates, sheet
+    index 2 = 4-yr rates. Capped at report year 2016 to avoid overlapping the modern
+    2020-method file ingested by cps_graduation_rate.
+
+    Run: make manage ARGS="bulk_load --source cps_graduation_rate_legacy"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.PostsecondaryMetric
+    custom_handler: apps.postsecondary.handlers.CpsGraduationRateLegacyHandler
+    recipe_version: 1
+- slug: cps_health_immunization
+  name: CPS · Student Immunization Compliance
+  kind: download
+  base_url: https://www.cps.edu/about/district-data/health-data/
+  download_path: ''
+  description: 'ISBE annual immunization compliance worksheet. Schools are keyed by
+    ``School RCDTS Code`` (15-digit ISBE identifier), not CPS School ID; the pipeline
+    resolves to School via ``School.isbe_rcdts``. Suppressed counts arrive as the
+    literal string ``<10`` and land as null ``value_numeric``; downstream consumers
+    should treat that as suppressed-small. Per-year DataSourcePages backfill SY2022-23
+    → SY2025-26. The SY2022-23 / SY2023-24 files use an older merged "Grade & Disease
+    Category" layout handled via ``header_merge_rows`` + ``split_column`` plus vocabulary-normalizing
+    transforms so metric_codes line up across years.
+
+    '
+  is_enabled: true
+  recipe_version: 4
+  recipe:
+    steps:
+    - url: https://www.cps.edu/about/district-data/health-data/
+      type: fetch
+      method: HEAD
+    placeholders: []
+    target_models:
+    - health.HealthMetric
+    recipe_version: 4
+- slug: cps_lsc_members
+  name: CPS · Local School Council Members + Meetings
+  kind: scrape
+  base_url: https://schoolinfo.cps.edu/Map-LSCMembers/
+  download_path: ''
+  description: 'Per-school LSC roster, vacancy/seat-cap snapshot, and 24-slot meeting
+    schedule pulled from three public ``api.cps.edu`` JSON endpoints (members / vacancies
+    / meetings). Charter and contract schools have no LSC by statute and ship no rows
+    from any endpoint — Coherence "systemic gaps" treats that as expected-missing
+    rather than coverage degradation.
+
+    Scheduled weekly via Celery beat (Sunday 05:00 America/Chicago) to catch in-term
+    roster turnover (resignations, replacements, schedule edits). Records carry ``cps_school_id``
+    so the persistence layer resolves each into the active School roster at write
+    time.
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    steps: []
+    placeholders:
+    - school_year
+    target_models:
+    - lsc.LSCMember
+    - lsc.LSCVacancyStatus
+    - lsc.LSCMeeting
+    custom_handler: apps.lsc.handler.LSCHandler
+    recipe_version: 1
+- slug: cps_my_voice_parent
+  name: CPS · My Voice My School Parent Survey
+  kind: download
+  base_url: https://www.cps.edu/about/district-data/metrics/surveys/
+  download_path: ''
+  description: 'District-wide parent survey results, one file per year on the CPS
+    surveys page. Despite the old "long-format" note, every published year is wide
+    (one row per school): SY2017-18 / SY2018-19 ship a "School Level Data" sheet with
+    a response rate plus three 0-100 measure scores (School Community, Parent-Teacher
+    Partnership, Quality of Facilities); SY2022-23 / SY2023-24 ship "summary" files
+    with the response rate and per-question means only. No files exist upstream for
+    SY2019-20 → SY2021-22 (COVID publication gap) and the SY2016-17 file falls below
+    the historic floor. Pre-2020 response rates are fractions (0.46) and get normalized
+    to percent points via cps_fraction_to_pct; suppressed schools ("< 25%" style sentinels)
+    land with null value_numeric. Per-year DataSourcePages carry the literal URLs.
+
+    '
+  is_enabled: true
+  recipe_version: 3
+  recipe:
+    steps:
+    - url: https://www.cps.edu/about/district-data/metrics/surveys/
+      type: fetch
+      method: HEAD
+    placeholders: []
+    target_models:
+    - surveys.SurveyMetric
+    recipe_version: 3
+- slug: cps_ontrack_9th
+  name: CPS · 9th Grade Freshman On-Track – School Level (2025 method)
+  kind: download
+  base_url: https://docs.google.com/spreadsheets/d/1YlNeq6pMUMAg8z56DTdVD9AIDjNiPxKr/export?format=xlsx
+  download_path: ''
+  description: 'CPS 9th Grade Freshman On-Track rates (2025 method: ≥6.5 credits for
+    district schools) for SY2021-22 through the most recently published year. Published
+    as a Google Sheets combined file with school-level and district totals. Only ALL/All
+    Students rows are ingested. Stores to PostsecondaryMetric with metric_code=''ontrack_9th_pct''.
+    learning.py supplements the CpsProfileMetric ''9ot'' series with this history
+    to show up to 5 years on the on-track sparkline.
+
+    Run: make manage ARGS="bulk_load --source cps_ontrack_9th"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.PostsecondaryMetric
+    custom_handler: apps.postsecondary.handlers.CpsOnTrack9thHandler
+    recipe_version: 1
+- slug: cps_ontrack_elem
+  name: CPS · Elementary (3rd-8th) On-Track – School Level (2025)
+  kind: download
+  base_url: https://docs.google.com/spreadsheets/d/12EAXIolMUQTZVB_SX-aFJZPLP_hMtysd/export?format=xlsx
+  download_path: ''
+  description: 'CPS Elementary On-Track rates for grades 3-8 (SY2021-22 through current).
+    Published as a Google Sheets combined file with school-level and district totals.
+    Only ALL/All Students rows are ingested. Stores to PostsecondaryMetric with metric_code=''ontrack_elem_pct''.
+    learning.py supplements the CpsProfileMetric ''grade_3_8_on_track_rate'' series
+    to show up to 5 years on the on-track sparkline.
+
+    Run: make manage ARGS="bulk_load --source cps_ontrack_elem"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.PostsecondaryMetric
+    custom_handler: apps.postsecondary.handlers.CpsOnTrackElemHandler
+    recipe_version: 1
+- slug: cps_school_profiles
+  name: CPS School Profiles
+  kind: scrape
+  base_url: https://www.cps.edu/schools/profiles/school-overview/{cps_school_id}
+  download_path: ''
+  description: 'CPS School Profile tree. 27 leaf pages under /schools/profiles/ per
+    school. base_url is the source-level heartbeat URL (school-overview landing).
+    Page templates and per-page recipes live on DataSourcePage rows.
+
+    '
+  is_enabled: true
+  recipe_version: 4
+  recipe:
+    steps:
+    - url: https://www.cps.edu/schools/profiles/school-overview/{cps_school_id}
+      type: fetch
+      method: HEAD
+    placeholders:
+    - cps_school_id
+    - school_year
+    target_models:
+    - cps_profile.CpsProfile
+    - cps_profile.CpsProfileMetric
+    recipe_version: 4
+- slug: isbe_act
+  name: ISBE · ACT Grade-11 Mean Scores (SY2024-25 onward)
+  kind: download
+  base_url: https://www.isbe.net/Documents/2025-Report-Card-Public-Data-Set.xlsx
+  download_path: ''
+  description: 'ISBE Report Card Public Data Set ``ACT`` sheet — Grade-11 ACT ELA
+    / Math / Science average scale scores (the only ACT subject means ISBE publishes;
+    modern ACT has no composite and no college-ready benchmark). The 40 MB workbook
+    carries every Illinois school, so ``row_filter`` keeps just the Chicago school
+    rows (``Level == "School"`` and RCDTS ``15-016`` region-county, which covers both
+    CPS district 2990 and Chicago state-authorized charters). RCDTS is published with
+    dashes and stripped to the compact 15-char form for school resolution. The 2025
+    data set is SY2024-25.
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    steps:
+    - url: https://www.isbe.net/Documents/2025-Report-Card-Public-Data-Set.xlsx
+      type: fetch
+    - type: extract_xlsx
+      pivot:
+        columns:
+        - ACT ELA Average Score - Grade 11
+        - ACT Math Average Score - Grade 11
+        - ACT Science Average Score - Grade 11
+        value_name: value_numeric
+        key_columns: []
+        variable_name: subject
+      sheet: ACT
+      field_map:
+        ACT ELA Average Score - Grade 11: ELA
+        ACT Math Average Score - Grade 11: Math
+        ACT Science Average Score - Grade 11: Science
+      header_row: 1
+      row_filter:
+      - column: Level
+        equals: School
+      - column: RCDTS
+        startswith: 15-016
+      extra_fields:
+        grade:
+          literal: '11'
+        family:
+          literal: ACT
+        metric_code:
+          literal: mean_scale_score
+        subgroup_code:
+          literal: ALL
+        school_year_start:
+          literal: 2024
+      target_model: assessment.AssessmentMetric
+      data_starts_at: 2
+      school_rcdts_column: RCDTS
+    - type: transform
+      field: isbe_rcdts
+      transform: strip_dashes
+    - type: transform
+      field: school_year_start
+      to_field: school_year
+      transform: cps_school_year_label_from_start_int
+    - type: transform
+      field: value_numeric
+      transform: cps_decimal_or_null
+    placeholders: []
+    target_models:
+    - assessment.AssessmentMetric
+    recipe_version: 1
+- slug: isbe_course_offerings
+  name: Illinois Report Card · Course Offerings
+  kind: scrape
+  base_url: https://www.illinoisreportcard.com/School.aspx?source=schoolhighlights&Schoolid={isbe_rcdts}
+  download_path: ''
+  description: 'illinoisreportcard.com''s School Highlights → Academic Courses tabs
+    (Advanced Placement, IB, Dual Credit, Electives, Fine and Applied Arts, Foreign
+    Languages, Other Academic Courses, CTE, Physical Education), one row per course
+    name per category. The handler POSTs directly to the site''s JSON API (api/WebMethods/HTML)
+    rather than following base_url — base_url here documents the page the API backs,
+    for a human checking the source. Contract sheet row 76 ("Course offerings, ES
+    + HS"). CPS publishes one year at a time — no year history to backfill.
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    steps: []
+    placeholders:
+    - isbe_rcdts
+    target_models:
+    - isbe.IsbeCourseOffering
+    custom_handler: apps.isbe.course_offerings_handler.IsbeCourseOfferingsHandler
+    recipe_version: 1
+- slug: isbe_growth_download
+  name: ISBE · Student Growth Percentile (bulk download)
+  kind: download
+  base_url: https://www.isbe.net/Pages/Illinois-State-Report-Card-Data.aspx
+  download_path: ''
+  description: "ISBE \"Cohort vs Baseline\" growth xlsx files — median student growth\
+    \ percentile (SGP) for ELA and Math, grades 3-8, all students.\nRun one invocation\
+    \ per year group:\n  bulk_load --source isbe_growth_download --school-year SY2022-23\n\
+    \  bulk_load --source isbe_growth_download --school-year SY2023-24\n  bulk_load\
+    \ --source isbe_growth_download --school-year historical\n    (historical emits\
+    \ both SY2018-19 and SY2021-22 from the multi-year\n     2019-2022 file; SY2019-20\
+    \ and SY2020-21 had no statewide IAR testing)\n\nSY2024-25 growth is already ingested\
+    \ by isbe_iar_download from the main bulk report-card xlsx — no separate run needed\
+    \ for that year.\n"
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - assessment.AssessmentMetric
+    custom_handler: apps.isbe.growth_handler.IsbeGrowthDownloadHandler
+    recipe_version: 1
+- slug: isbe_iar_download
+  name: ISBE · IAR Proficiency (bulk download)
+  kind: download
+  base_url: https://www.isbe.net/Pages/Illinois-State-Report-Card-Data.aspx
+  download_path: ''
+  description: 'Annual ISBE bulk xlsx — IAR ELA and Math proficiency rates (grades
+    3-8, all-students) for CPS schools matched by RCDTS. Covers SY2021-22 through
+    SY2024-25. Run one year at a time with --school-year. After ingesting all four
+    years, run replace_iar_with_isbe to retire the CPS source. Also ingests 8th-grade
+    Algebra I EOC pass rate from the same file''s "General" sheet (family=IAR, subject="Algebra
+    I", grade="8", metric_code=pct_met_or_exceeded) — the same tuple cps_assessment_iar_parcc
+    writes for SY2015-16 through SY2017-18 only. No year overlap between the two,
+    so nothing needs replacing here; ISBE is the ongoing/primary source for this metric
+    going forward, CPS is backfill-only.
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - assessment.AssessmentMetric
+    custom_handler: apps.isbe.iar_handler.IsbeIarDownloadHandler
+    recipe_version: 1
+- slug: isbe_kids_download
+  name: ISBE · Kindergarten Readiness / KIDS (bulk download)
+  kind: download
+  base_url: ''
+  download_path: ''
+  description: Kindergarten Individual Development Survey (KIDS) readiness rates from
+    the ISBE Report Card bulk xlsx. Covers SY2023-24 and SY2024-25.
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - isbe.KidsReadiness
+    custom_handler: apps.isbe.kids_handler.IsbeKidsDownloadHandler
+    recipe_version: 1
+- slug: isbe_report_card
+  name: ISBE Report Card
+  kind: scrape
+  base_url: https://rcc.isbe.net/v1/ReportCardService/(En)/Domain(School)/Id({isbe_rcdts})/(DemographicProfile)/({isbe_year})/(all)/Table/(json)
+  download_path: ''
+  description: 'Illinois State Board of Education annual Report Card per school. Placeholders:
+    {isbe_rcdts}, {year}.
+
+    Two-hop JSON API. Hop 1 returns a manifest with a `resourceUrl` pointing at the
+    actual data file; hop 2 returns JSONP-wrapped DataTable rows that we flatten via
+    parse_isbe_table.
+
+    '
+  is_enabled: true
+  recipe_version: 4
+  recipe:
+    steps:
+    - url: https://rcc.isbe.net/v1/ReportCardService/(En)/Domain(School)/Id({isbe_rcdts})/(DemographicProfile)/({isbe_year})/(all)/Table/(json)
+      type: fetch
+      method: GET
+    - type: chain_fetch
+      from_path: reportList.0.resourceUrl
+      unwrap_jsonp: true
+    - type: parse_isbe_table
+      data_path: ReportData.DataTable
+    - mode: first
+      type: map_to
+      fields:
+        enrollment:
+          from: NoEnrollment
+          transforms:
+          - isbe_int
+        mobility_rate:
+          from: Mobility
+          transforms:
+          - isbe_pct
+        attendance_rate:
+          from: Attendance
+          transforms:
+          - isbe_pct
+        graduation_rate:
+          from: GraduationRate
+          transforms:
+          - isbe_pct
+        chronic_absenteeism:
+          from: PercentChronicTruants
+          transforms:
+          - isbe_pct
+      target_model: isbe.IsbeReportCard
+    placeholders:
+    - isbe_rcdts
+    - isbe_year
+    - school_year
+    target_models:
+    - isbe.IsbeReportCard
+    recipe_version: 4
+- slug: isbe_report_card_download
+  name: ISBE Report Card (Bulk Download)
+  kind: download
+  base_url: https://www.isbe.net/Pages/Illinois-State-Report-Card-Data.aspx
+  download_path: ''
+  description: Annual bulk xlsx — teacher attendance, teacher evaluation, novice teachers,
+    principal turnover.
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - isbe.IsbeReportCard
+    custom_handler: apps.isbe.handler.IsbeReportCardDownloadHandler
+    recipe_version: 1
+- slug: lps_district
+  name: CPS · Learn.Plan.Succeed. – Citywide (All Schools)
+  kind: download
+  base_url: https://docs.google.com/spreadsheets/d/1dWMUd_qUYKhFHOG6aCXZ4tuUuesIVQMn/export?format=xlsx
+  download_path: ''
+  description: 'CPS Learn.Plan.Succeed. citywide aggregate rates (All Schools combined)
+    for SY2019-20 through SY2024-25. Includes demographic breakdowns by gender and
+    race/ethnicity. Stores ''% With Concrete Plan'' into GraduationDistrictRate with
+    metric_code=''lps_concrete_plan_pct''. The all-students row uses group_category=''All'',
+    group_name=''ALL''. Source file is a Google Sheets export with one ''All Schools''
+    sheet per year.
+
+    Run: make manage ARGS="bulk_load --source lps_district"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.GraduationDistrictRate
+    custom_handler: apps.postsecondary.lps_handlers.LpsDistrictHandler
+    recipe_version: 1
+- slug: lps_school_level
+  name: CPS · Learn.Plan.Succeed. – School Level
+  kind: download
+  base_url: https://docs.google.com/spreadsheets/d/1OtbyFGH1b63LzDYgcxatysclFQvWpzGg/export?format=xlsx
+  download_path: ''
+  description: 'CPS Learn.Plan.Succeed. school-level concrete postsecondary plan rates
+    for SY2019-20 through SY2024-25. Each row is one school in one year. Stores ''%
+    With Concrete Plan'' into PostsecondaryMetric with metric_code=''lps_concrete_plan_pct''.
+    Source file is a Google Sheets export with one pair of sheets per year (District
+    schools / Non-District schools).
+
+    Run: make manage ARGS="bulk_load --source lps_school_level"
+
+    '
+  is_enabled: true
+  recipe_version: 1
+  recipe:
+    target_models:
+    - postsecondary.PostsecondaryMetric
+    custom_handler: apps.postsecondary.lps_handlers.LpsSchoolHandler
+    recipe_version: 1

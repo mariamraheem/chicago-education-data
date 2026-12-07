@@ -8,14 +8,17 @@ NAEP_Compiled_Wide.xlsx used for the 2026 NAEP brief.
 
 One API call per subject x grade x student-group variable x year, with all
 jurisdictions in the same call. The API docs say to keep calls small to avoid
-timeouts, so years are not batched. If a call errors, it's retried one
-jurisdiction at a time so one bad district doesn't wipe out the rest.
+timeouts, so years are not batched into one call. A few years run at the same
+time (MAX_WORKERS) and every call reuses one connection. If a call errors, it's
+retried one jurisdiction at a time so one bad district doesn't wipe out the rest.
 
 Inputs:  none (API only). Docs: https://www.nationsreportcard.gov/api_documentation.aspx
 Outputs: naep/data/raw/naep_<subject>_g<grade>_<variable>.json
          -- the API's "result" rows as returned, plus a log of every request
 Run:     python naep/scripts/01_scrape.py            # skips files already present
          python naep/scripts/01_scrape.py --force    # re-download everything
+         python naep/scripts/01_scrape.py --variables TOTAL --grades 4 8
+             # only all-student scores for grades 4 and 8 (what State of CPS section 2 reads)
 
 NAEP releases every two years. When a new year comes out, add it to YEARS.
 Note: NAEP says API results can change over time (revisions), so --force
@@ -26,6 +29,7 @@ from __future__ import annotations
 import argparse
 import json
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -40,6 +44,8 @@ API_URL = "https://www.nationsreportcard.gov/DataService/GetAdhocData.aspx"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; K1C-data-pipeline/1.0) requests"}
 SLEEP_BETWEEN_CALLS = 0.5  # seconds -- be nice to the API
 TIMEOUT = 120
+MAX_WORKERS = 3            # years pulled at the same time; keep at 3 or fewer (API asks for small calls)
+SESSION = requests.Session()   # one connection reused for every call
 
 # assessment years in the hand-built workbook. 1990-1994 only exist without
 # accommodations (R2); everything else uses the API default (R3).
@@ -126,7 +132,7 @@ def call_api(subject: str, grade: int, variable: str, year: int, juris: list[str
         "Year": year_param(year),
     }
     try:
-        r = requests.get(API_URL, params=params, headers=HEADERS, timeout=TIMEOUT)
+        r = SESSION.get(API_URL, params=params, headers=HEADERS, timeout=TIMEOUT)
         # error bodies have raw line breaks in them, so they don't parse as strict json
         body = json.loads(r.text, strict=False)
     except (requests.RequestException, ValueError) as e:
@@ -176,13 +182,17 @@ def pull_one(subject: str, grade: int, variable: str, year: int) -> tuple[list, 
 def scrape_file(subject: str, grade: int, variable: str, dest: Path) -> int:
     """Pull every year for one subject/grade/variable and write the raw JSON."""
     all_rows, all_log = [], []
-    for year in YEARS:
-        rows, log = pull_one(subject, grade, variable, year)
+
+    # a few years at a time; map() hands results back in YEARS order, so the file
+    # looks the same as a one-at-a-time run
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+        results = list(pool.map(lambda y: pull_one(subject, grade, variable, y), YEARS))
+
+    for year, (rows, log) in zip(YEARS, results):
         skipped = any(x.get("note", "").startswith("not assessed") for x in log)
         print(f"    {year}: {'not assessed' if skipped else f'{len(rows)} rows'}", flush=True)
         all_rows.extend(rows)
         all_log.extend(log)
-        time.sleep(SLEEP_BETWEEN_CALLS)
 
     out = {
         "source": API_URL,
@@ -203,13 +213,19 @@ def scrape_file(subject: str, grade: int, variable: str, dest: Path) -> int:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true", help="re-download files already present")
+    ap.add_argument("--variables", nargs="+", default=list(VARIABLES), choices=list(VARIABLES),
+                    help="student-group variables to pull (default: all)")
+    ap.add_argument("--grades", nargs="+", type=int, default=GRADES, choices=GRADES,
+                    help="grades to pull (default: all)")
     args = ap.parse_args()
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     written, skipped, empty = 0, 0, []
 
     for (subject, grade) in SUBSCALES:
-        for variable in VARIABLES:
+        if grade not in args.grades:
+            continue
+        for variable in args.variables:
             dest = RAW_DIR / f"naep_{subject}_g{grade}_{variable.lower()}.json"
             if dest.exists() and dest.stat().st_size > 0 and not args.force:
                 skipped += 1

@@ -4,3 +4,4 @@
 # Large data files are stored with Git LFS
 yrbs/data/raw/*.dat filter=lfs diff=lfs merge=lfs -text
 *.parquet filter=lfs diff=lfs merge=lfs -text
+yrbs/data/clean/yrbs_microdata_1991_2025.parquet filter=lfs diff=lfs merge=lfs -text
