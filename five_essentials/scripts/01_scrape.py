@@ -5,6 +5,7 @@ Replaces the Selenium version. Each report page embeds its full data as JSON in
 <script id="app_data" data-data="...">, so plain HTTP requests are enough: no browser,
 no ChromeDriver.
 
+NOTE that five essentials data should only be scraped from 2025 and 2026 web pages. All other data are outdated
 Usage:
     python five_essentials/scripts/01_scrape.py                  # last 5 surveys (e.g. 2022-2026)
     python five_essentials/scripts/01_scrape.py --years 2024 2025 2026
@@ -24,6 +25,7 @@ Outputs (five_essentials/data/clean/ unless --out is given):
                                     (the "CPS" comparison on each report; NOT a mean of school scores)
 Score codes: 1-99 = score; negative codes are the site's "no score" flags, decoded in
 `score_status` (no_report, not_eligible, P).
+
 """
 import argparse
 import html

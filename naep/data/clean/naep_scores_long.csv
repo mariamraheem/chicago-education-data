@@ -1,0 +1,1953 @@
+year,jurisdiction_code,jurisdiction,subject,grade,group_type,group,api_variable,api_value,api_label,recognized_group,average_scale_score,is_displayable,error_flag
+1990,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,131400
+1990,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,131400
+1990,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,260.551434334685,1,8
+1990,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,213.065106513695,1,8
+1990,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,262.553400251886,1,8
+1990,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,211.607134997571,1,8
+1990,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,261.743969672967,1,8
+1990,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1990,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1990,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,131400
+1992,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,131400
+1992,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,,0,131400
+1992,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,,0,131400
+1992,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,219.711297946388,1,8
+1992,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,268.392274387605,1,8
+1992,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,216.737233780509,1,8
+1992,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,260.037676237691,1,8
+1992,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,218.584407651333,1,8
+1992,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,266.869669674271,1,8
+1992,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,214.829961267963,1,8
+1992,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,257.881631363802,1,8
+1992,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,328
+1992,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1992,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,,0,131400
+1994,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,,0,131400
+1994,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,214.261426003004,1,8
+1994,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,259.643122329506,1,8
+1994,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,212.333467075468,1,8
+1994,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,257.301498330658,1,8
+1994,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1994,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,328
+1994,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,328
+1996,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,131392
+1996,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,131392
+1996,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.50420236869,1,0
+1996,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,270.461479857252,1,0
+1996,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,222.034757194769,1,0
+1996,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,268.797473713753,1,0
+1996,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1996,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+1996,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,,0,131392
+1998,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,,0,131392
+1998,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,,0,288
+1998,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,,0,288
+1998,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,214.766393936642,1,0
+1998,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,262.939002183963,1,0
+1998,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,212.815205030177,1,0
+1998,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,260.661401275178,1,0
+1998,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+1998,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+1998,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,131392
+2000,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,131392
+2000,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,,0,131392
+2000,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,222.975988016226,1,0
+2000,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.548708570806,1,0
+2000,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,225.582028357341,1,0
+2000,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.100133791048,1,0
+2000,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,213.361418767004,1,0
+2000,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,224.206032410196,1,0
+2000,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,271.829034996469,1,0
+2000,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,211.313126272914,1,0
+2000,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2000,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2000,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,195.4162151934,1,0
+2002,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,235.782542365354,1,0
+2002,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,193.309959928477,1,0
+2002,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,249.315785486426,1,0
+2002,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,190.518073061148,1,131072
+2002,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,239.810524714068,1,131072
+2002,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,205.941371349575,1,0
+2002,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,248.069387278213,1,0
+2002,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,,0,288
+2002,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,,0,288
+2002,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,202.098780803156,1,0
+2002,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,250.25215537131,1,0
+2002,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,190.983065551724,1,0
+2002,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,236.739079654103,1,0
+2002,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,218.584045295246,1,0
+2002,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,264.341940975291,1,0
+2002,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,216.79824213893,1,0
+2002,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,262.749748119537,1,0
+2002,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,206.190850895982,1,0
+2002,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,288
+2002,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2002,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2002,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,215.727953347172,1,0
+2003,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,244.326985294769,1,0
+2003,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,196.663272403,1,0
+2003,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,239.526134491848,1,0
+2003,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,219.790195681293,1,0
+2003,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,261.843851461908,1,0
+2003,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,205.965147170138,1,0
+2003,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,252.421243915415,1,0
+2003,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,241.802736416052,1,0
+2003,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,278.67527135881,1,0
+2003,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,219.014085584911,1,0
+2003,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,261.933665871187,1,0
+2003,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,214.002608690829,1,0
+2003,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,254.408577017564,1,0
+2003,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,197.810734322458,1,0
+2003,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,248.35652188903,1,0
+2003,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,214.716743576082,1,0
+2003,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,252.668356900142,1,0
+2003,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,195.229842031529,1,0
+2003,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,240.332273428717,1,0
+2003,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,204.919850427599,1,131072
+2003,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,243.059638247651,1,131072
+2003,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,188.374478503638,1,131072
+2003,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,238.700733278197,1,131072
+2003,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,226.949674944047,1,0
+2003,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,263.976080333122,1,0
+2003,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,206.573589227264,1,0
+2003,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,245.841578348242,1,0
+2003,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.856775292011,1,0
+2003,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,277.160080956322,1,0
+2003,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,216.3042879829,1,0
+2003,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,266.408968905567,1,0
+2003,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.957150048232,1,0
+2003,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,261.874933299468,1,0
+2003,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,204.33491084678,1,0
+2003,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,248.627157749803,1,0
+2003,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,215.804597704843,1,0
+2003,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,245.078838032307,1,0
+2003,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,193.527585486668,1,0
+2003,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,234.318869697408,1,0
+2003,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.928248674653,1,0
+2003,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,277.563392032194,1,0
+2003,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,218.23619516439,1,0
+2003,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,263.290273386919,1,0
+2003,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.952802361629,1,0
+2003,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,276.115275580545,1,0
+2003,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,216.455999255802,1,0
+2003,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,261.332615070265,1,0
+2003,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,226.359601983227,1,0
+2003,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,265.768403753447,1,0
+2003,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,209.881923798981,1,0
+2003,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,251.789184540653,1,0
+2003,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,225.986361155227,1,0
+2003,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.204170399833,1,0
+2003,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,207.77337390974,1,0
+2003,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,249.998798772995,1,0
+2003,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2003,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2003,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,220.829431995036,1,0
+2005,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,245.07909372441,1,0
+2005,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,201.016934771209,1,0
+2005,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,239.550437685382,1,0
+2005,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,241.971048866957,1,0
+2005,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,280.750916762157,1,0
+2005,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,216.562119592957,1,0
+2005,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,256.505494393899,1,0
+2005,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,229.356288045842,1,0
+2005,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,269.918947756948,1,0
+2005,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,207.301238232636,1,0
+2005,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,253.165686474141,1,0
+2005,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,244.475564552172,1,0
+2005,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,280.554113136236,1,0
+2005,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,221.488822860326,1,0
+2005,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,259.450944153602,1,0
+2005,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,215.524802498667,1,0
+2005,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,258.089339336435,1,0
+2005,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,198.445111049906,1,0
+2005,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,249.207811293174,1,0
+2005,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,220.022162804782,1,0
+2005,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,249.079369039954,1,0
+2005,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,197.137238459434,1,0
+2005,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,239.664537510816,1,0
+2005,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,211.122298531209,1,131072
+2005,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,245.215780768922,1,131072
+2005,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,190.78735568684,1,131072
+2005,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,238.20309296003,1,131072
+2005,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.172509015405,1,0
+2005,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,267.263657937137,1,0
+2005,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,210.556433319711,1,0
+2005,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,248.097553784181,1,0
+2005,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.067493972686,1,0
+2005,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,277.672238913307,1,0
+2005,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,216.489719991402,1,0
+2005,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,263.517029687837,1,0
+2005,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,227.561895943547,1,0
+2005,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,265.065968966599,1,0
+2005,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,205.676231134997,1,0
+2005,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,250.247532781909,1,0
+2005,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,220.219566168453,1,0
+2005,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,250.36249586926,1,0
+2005,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,195.54134685202,1,0
+2005,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,239.498918391001,1,0
+2005,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.870745610556,1,0
+2005,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,278.819811032215,1,0
+2005,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,218.983462655828,1,0
+2005,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,262.169658855575,1,0
+2005,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.101845034792,1,0
+2005,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,277.519684495209,1,0
+2005,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,217.302461151635,1,0
+2005,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,260.404509701013,1,0
+2005,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,230.551132312235,1,0
+2005,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,266.535792138202,1,0
+2005,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,212.89020910047,1,0
+2005,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,251.144141722798,1,0
+2005,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.429103220388,1,0
+2005,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,270.330687877613,1,0
+2005,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,207.600734444789,1,0
+2005,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,253.374160084436,1,0
+2005,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2005,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2005,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.743514812858,1,0
+2007,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,256.319914167492,1,0
+2007,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,207.202140605642,1,0
+2007,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,245.047414072193,1,0
+2007,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.734452789643,1,0
+2007,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.659612957665,1,0
+2007,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,217.675082273196,1,0
+2007,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,256.763842474288,1,0
+2007,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.840810560248,1,0
+2007,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,276.407085328161,1,0
+2007,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,209.918980659665,1,0
+2007,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,253.83832805078,1,0
+2007,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,243.851676386469,1,0
+2007,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.692034057107,1,0
+2007,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,222.262735662962,1,0
+2007,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,259.624799840364,1,0
+2007,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,219.54905986229,1,0
+2007,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,260.408697582391,1,0
+2007,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,200.513715633174,1,0
+2007,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,249.609639603269,1,0
+2007,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,215.393846890017,1,0
+2007,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,256.53338758043,1,0
+2007,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,198.006613958408,1,0
+2007,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,246.338285947824,1,0
+2007,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,213.698898810354,1,131072
+2007,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,248.198742417967,1,131072
+2007,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,197.085950395474,1,131072
+2007,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,240.793624795109,1,131072
+2007,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.238292261905,1,0
+2007,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.466293759994,1,0
+2007,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,205.549991052012,1,0
+2007,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,251.775205074256,1,0
+2007,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.287041319371,1,0
+2007,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,280.497096028329,1,0
+2007,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,219.386811378061,1,0
+2007,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,262.826617097915,1,0
+2007,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,229.741502515778,1,0
+2007,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,268.653334936383,1,0
+2007,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,208.253507612751,1,0
+2007,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,249.864486373756,1,0
+2007,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,220.914865836897,1,0
+2007,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,257.345323286314,1,0
+2007,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,195.753179530911,1,0
+2007,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,240.386172545858,1,0
+2007,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,239.715769387218,1,0
+2007,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,281.34568687101,1,0
+2007,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,220.988929569513,1,0
+2007,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,262.791677985083,1,0
+2007,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,239.06429300559,1,0
+2007,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,280.169461427268,1,0
+2007,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,219.65707104346,1,0
+2007,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,261.013950653666,1,0
+2007,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,236.029424252832,1,0
+2007,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,269.61340367703,1,0
+2007,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,212.951824557835,1,0
+2007,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,249.198049997541,1,0
+2007,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.926871873679,1,0
+2007,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,272.432002412495,1,0
+2007,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,209.961794036397,1,0
+2007,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,249.961122926983,1,0
+2007,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2007,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2007,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,225.345249447212,1,0
+2009,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,259.424812851169,1,0
+2009,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,209.159130585887,1,0
+2009,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,249.837318864409,1,0
+2009,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.464692874932,1,0
+2009,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,287.194450105466,1,0
+2009,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,220.350774430225,1,0
+2009,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,261.068393584767,1,0
+2009,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,222.205343849073,1,0
+2009,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,257.077225195576,1,0
+2009,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,201.994867732302,1,0
+2009,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,244.605311444025,1,0
+2009,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,236.23353465682,1,0
+2009,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,279.473266050875,1,0
+2009,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,215.024165086199,1,0
+2009,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,257.318081210768,1,0
+2009,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,244.938040898303,1,0
+2009,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.501857964079,1,0
+2009,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,224.5149191826,1,0
+2009,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,259.462091097159,1,0
+2009,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,221.878558637671,1,0
+2009,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,263.606739668375,1,0
+2009,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,202.180809155601,1,0
+2009,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,249.139720542868,1,0
+2009,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,213.481040196641,1,0
+2009,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,255.805547111887,1,0
+2009,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,193.745364028958,1,0
+2009,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,242.396566101494,1,0
+2009,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,199.75751792098,1,0
+2009,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,238.14895069005,1,0
+2009,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,187.269569176671,1,0
+2009,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,232.150487876835,1,0
+2009,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,219.990747445241,1,131072
+2009,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,251.062272440566,1,131072
+2009,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,203.475699522581,1,131072
+2009,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,240.302011781229,1,131072
+2009,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,218.924119868661,1,0
+2009,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,258.326102264344,1,0
+2009,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,197.263826640972,1,0
+2009,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,239.634041056613,1,0
+2009,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.794152222623,1,0
+2009,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,276.871749075189,1,0
+2009,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,211.389886042245,1,0
+2009,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,251.861500515901,1,0
+2009,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,238.28566884936,1,0
+2009,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.431416992088,1,0
+2009,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,219.16577996227,1,0
+2009,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,264.514002261585,1,0
+2009,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,232.829476387965,1,0
+2009,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,271.100420974998,1,0
+2009,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,219.426595513045,1,0
+2009,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,258.506159489027,1,0
+2009,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.317971799977,1,0
+2009,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,271.166237139335,1,0
+2009,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,210.038425762669,1,0
+2009,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,252.362210931374,1,0
+2009,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,221.87665731781,1,0
+2009,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,258.425083465859,1,0
+2009,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,197.409643971121,1,0
+2009,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,243.782085522691,1,0
+2009,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,236.336908422437,1,0
+2009,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,272.751055962288,1,0
+2009,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,221.160945952549,1,0
+2009,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,260.68604421205,1,0
+2009,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,219.903870966637,1,0
+2009,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,251.355617021418,1,0
+2009,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,196.031632487186,1,0
+2009,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,241.367976228338,1,0
+2009,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,239.67186877293,1,0
+2009,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.909818195293,1,0
+2009,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,220.94494004277,1,0
+2009,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,264.009995529273,1,0
+2009,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,239.093314491012,1,0
+2009,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,281.674781063299,1,0
+2009,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,219.599030284342,1,0
+2009,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,262.293617740823,1,0
+2009,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.469668739776,1,0
+2009,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,272.779769841658,1,0
+2009,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,216.804779433413,1,0
+2009,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,252.447491252599,1,0
+2009,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,221.558084210608,1,0
+2009,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.559319726734,1,0
+2009,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,195.045479223595,1,0
+2009,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,247.033313840381,1,0
+2009,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,236.271005469,1,0
+2009,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,280.094495007243,1,0
+2009,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,212.832057150353,1,0
+2009,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,254.420193009463,1,0
+2009,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2009,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2009,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.442054670806,1,0
+2011,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.929371701802,1,0
+2011,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,208.908959304359,1,0
+2011,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,253.878942160466,1,0
+2011,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,228.122937624495,1,0
+2011,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,265.908832438363,1,0
+2011,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,211.599201759892,1,0
+2011,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,252.619177205401,1,0
+2011,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,245.354061951885,1,0
+2011,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,286.927511031718,1,0
+2011,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,223.626821762924,1,0
+2011,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,261.448460590017,1,0
+2011,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,225.589136375846,1,0
+2011,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,261.381516961427,1,0
+2011,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,200.498154584442,1,0
+2011,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,245.83307644494,1,0
+2011,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.237259950153,1,0
+2011,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,281.624636873877,1,0
+2011,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,217.001083926736,1,0
+2011,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,254.671768960534,1,0
+2011,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,246.863197790862,1,0
+2011,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,285.376683508689,1,0
+2011,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,224.187552821507,1,0
+2011,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,264.869836233055,1,0
+2011,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.76479571411,1,0
+2011,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,270.358823198002,1,0
+2011,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,203.266147049788,1,0
+2011,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,252.836601975722,1,0
+2011,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,215.818703660991,1,0
+2011,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,255.977838858136,1,0
+2011,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,192.538110620178,1,0
+2011,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,240.12921609299,1,0
+2011,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.825862303109,1,0
+2011,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.269188990631,1,0
+2011,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,203.686435117254,1,0
+2011,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,247.57802403529,1,0
+2011,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,203.157549007654,1,0
+2011,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,246.194919285886,1,0
+2011,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,191.067559520854,1,0
+2011,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,236.57026405463,1,0
+2011,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,221.820671953571,1,131072
+2011,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,255.496493213038,1,131072
+2011,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,201.021185003724,1,131072
+2011,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,236.878719214652,1,131072
+2011,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,217.738323973117,1,0
+2011,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,256.038691513679,1,0
+2011,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,194.252299591151,1,0
+2011,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,237.508149769055,1,0
+2011,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,243.328614183983,1,0
+2011,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,282.103463464251,1,0
+2011,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,230.834190309878,1,0
+2011,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,264.451677270544,1,0
+2011,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.039576389144,1,0
+2011,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,279.317593506328,1,0
+2011,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,213.044439953124,1,0
+2011,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,252.485717847786,1,0
+2011,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,238.836878932328,1,0
+2011,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,283.228134687939,1,0
+2011,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,219.357498259988,1,0
+2011,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,265.643729382276,1,0
+2011,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,235.241436801719,1,0
+2011,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,274.174045059762,1,0
+2011,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,222.790958858319,1,0
+2011,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,259.688734339931,1,0
+2011,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.888905687149,1,0
+2011,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.966308843825,1,0
+2011,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,210.899063951679,1,0
+2011,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,254.580008056911,1,0
+2011,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.242108860857,1,0
+2011,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,260.746612058225,1,0
+2011,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,200.619028241256,1,0
+2011,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,246.143590008505,1,0
+2011,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.510883666395,1,0
+2011,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,271.745431098463,1,0
+2011,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,221.008926472532,1,0
+2011,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,259.853355841119,1,0
+2011,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,219.54792512977,1,0
+2011,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,254.206927917811,1,0
+2011,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,195.487544446067,1,0
+2011,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,238.181431014169,1,0
+2011,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.6832058282,1,0
+2011,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,283.851219074008,1,0
+2011,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,221.214563315162,1,0
+2011,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,265.198760593294,1,0
+2011,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.111883013115,1,0
+2011,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.727131008882,1,0
+2011,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,220.025911570376,1,0
+2011,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,263.592526330789,1,0
+2011,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.45643330186,1,0
+2011,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,272.080633769884,1,0
+2011,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,216.391247895581,1,0
+2011,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,254.366412011262,1,0
+2011,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,225.312391096819,1,0
+2011,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.918102561124,1,0
+2011,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,198.754075599409,1,0
+2011,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,246.770986538834,1,0
+2011,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,238.9357931542,1,0
+2011,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,278.480854356561,1,0
+2011,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,215.414722041389,1,0
+2011,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,256.039975097157,1,0
+2011,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2011,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2011,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.533984164808,1,0
+2013,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.773099718688,1,0
+2013,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,206.552212086225,1,0
+2013,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,255.960442097688,1,0
+2013,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.098261411454,1,0
+2013,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,266.838507043003,1,0
+2013,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,214.282865342426,1,0
+2013,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,254.672321610433,1,0
+2013,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,244.967554417047,1,0
+2013,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,284.580292881198,1,0
+2013,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,220.805254848104,1,0
+2013,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,261.160845074946,1,0
+2013,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,222.870648687453,1,0
+2013,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,259.779509887677,1,0
+2013,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,204.260676337356,1,0
+2013,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,251.769500856842,1,0
+2013,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,236.873763990566,1,0
+2013,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,283.143159794464,1,0
+2013,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,214.402762290981,1,0
+2013,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,256.517217064958,1,0
+2013,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,247.354553699298,1,0
+2013,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,289.035542615442,1,0
+2013,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,226.44263597519,1,0
+2013,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,266.43244510401,1,0
+2013,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,230.500815801527,1,0
+2013,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,268.868718118435,1,0
+2013,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,206.153281232456,1,0
+2013,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,253.499289866093,1,0
+2013,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,216.267634297571,1,0
+2013,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,252.730301970311,1,0
+2013,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,189.663886518131,1,0
+2013,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,238.764897313246,1,0
+2013,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.222098867559,1,0
+2013,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.622938221366,1,0
+2013,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,204.651506639614,1,0
+2013,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,251.31694364267,1,0
+2013,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,204.253108310522,1,0
+2013,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,239.81675374961,1,0
+2013,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,189.708945549827,1,0
+2013,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,239.296083520787,1,0
+2013,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,228.614294913065,1,131072
+2013,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,260.285359099771,1,131072
+2013,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,205.725721838738,1,131072
+2013,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,244.588396569211,1,131072
+2013,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,219.685020694859,1,0
+2013,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,259.663204942757,1,0
+2013,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,195.854427359594,1,0
+2013,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,244.569187781654,1,0
+2013,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,242.800370306295,1,0
+2013,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,283.710962148415,1,0
+2013,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,227.840554293136,1,0
+2013,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,267.120823705579,1,0
+2013,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.895770669826,1,0
+2013,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,280.492411245313,1,0
+2013,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,207.859233071408,1,0
+2013,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,252.192858545582,1,0
+2013,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,239.000204017003,1,0
+2013,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,284.897647164169,1,0
+2013,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,218.540183872207,1,0
+2013,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,266.898720958132,1,0
+2013,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,233.695562792725,1,0
+2013,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,273.459372037002,1,0
+2013,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,220.939400261962,1,0
+2013,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,260.61233770428,1,0
+2013,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.95756656829,1,0
+2013,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,275.523881733002,1,0
+2013,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,212.432384865746,1,0
+2013,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,257.62820762575,1,0
+2013,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,228.463311182172,1,0
+2013,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.306943330117,1,0
+2013,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,204.847288587032,1,0
+2013,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,249.803537980854,1,0
+2013,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.401893781009,1,0
+2013,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.791095723291,1,0
+2013,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,223.10569860317,1,0
+2013,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,258.977233083655,1,0
+2013,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,221.448833368965,1,0
+2013,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,257.251118439015,1,0
+2013,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,198.705249071146,1,0
+2013,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,241.540259976516,1,0
+2013,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,241.550783175736,1,0
+2013,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,284.606823544421,1,0
+2013,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,221.832168044373,1,0
+2013,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,267.598313994883,1,0
+2013,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,241.180191279369,1,0
+2013,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,283.615036453665,1,0
+2013,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,220.674711019141,1,0
+2013,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,266.019136091493,1,0
+2013,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.842179282898,1,0
+2013,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.622617583707,1,0
+2013,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,216.270018057478,1,0
+2013,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,256.429815332416,1,0
+2013,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.381809011513,1,0
+2013,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,266.463764597702,1,0
+2013,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,199.925024944805,1,0
+2013,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,248.510134131489,1,0
+2013,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.880720171917,1,0
+2013,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,276.886168947783,1,0
+2013,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,217.767128095333,1,0
+2013,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,259.576624859218,1,0
+2013,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2013,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2013,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,230.579212575684,1,0
+2015,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,270.724176666011,1,0
+2015,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,206.889531744678,1,0
+2015,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,250.991700929452,1,0
+2015,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,228.087950862842,1,0
+2015,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,266.372002777081,1,0
+2015,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,212.123485739389,1,0
+2015,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,252.461299950029,1,0
+2015,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,246.141690671483,1,0
+2015,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,283.993642775773,1,0
+2015,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,220.01642562429,1,0
+2015,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,261.493357564867,1,0
+2015,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,214.955470708406,1,0
+2015,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,255.237371778523,1,0
+2015,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,198.948832844042,1,0
+2015,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,243.423694477702,1,0
+2015,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.530490224864,1,0
+2015,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,281.145546549053,1,0
+2015,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,219.46444853879,1,0
+2015,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,257.865051472963,1,0
+2015,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,247.821038929078,1,0
+2015,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,286.229627677824,1,0
+2015,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,225.579082768602,1,0
+2015,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,262.672188880416,1,0
+2015,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.942949658617,1,0
+2015,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.879455971407,1,0
+2015,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,213.040149984621,1,0
+2015,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,256.596956668845,1,0
+2015,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,219.149849002484,1,0
+2015,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,254.322818176326,1,0
+2015,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,196.80513399331,1,0
+2015,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,240.155417937362,1,0
+2015,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.924142101658,1,0
+2015,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,270.871319683193,1,0
+2015,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,204.020628206772,1,0
+2015,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,249.58938765732,1,0
+2015,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,204.657190012488,1,0
+2015,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,244.155876437904,1,0
+2015,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,186.431615250791,1,0
+2015,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,237.278316793928,1,0
+2015,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,232.214544823831,1,131072
+2015,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,258.366303946087,1,131072
+2015,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,213.897758526025,1,131072
+2015,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,244.709351664392,1,131072
+2015,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,242.795819805878,1,0
+2015,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,274.528181176993,1,0
+2015,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,225.265559661578,1,0
+2015,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,263.795515204189,1,0
+2015,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,217.679740324421,1,0
+2015,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,256.871311054627,1,0
+2015,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,198.948465659036,1,0
+2015,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,241.840928594698,1,0
+2015,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,243.611119960308,1,0
+2015,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,275.621329659557,1,0
+2015,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,229.645898541814,1,0
+2015,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,261.026195565452,1,0
+2015,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,238.707398509467,1,0
+2015,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,276.484872030522,1,0
+2015,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,209.550471783676,1,0
+2015,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,251.633580463107,1,0
+2015,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.307813789509,1,0
+2015,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,281.968567276813,1,0
+2015,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,222.022267695473,1,0
+2015,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,266.806728332711,1,0
+2015,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,235.73618647922,1,0
+2015,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,271.586249064109,1,0
+2015,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,221.946718361331,1,0
+2015,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,261.417440836039,1,0
+2015,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.987516900487,1,0
+2015,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.766877626153,1,0
+2015,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,213.634720781212,1,0
+2015,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,256.64857887148,1,0
+2015,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,224.179599276033,1,0
+2015,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,263.483577398268,1,0
+2015,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,204.430146140246,1,0
+2015,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,250.904636618546,1,0
+2015,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,242.101765181464,1,0
+2015,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.498068091242,1,0
+2015,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,226.412849751093,1,0
+2015,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,264.61617081221,1,0
+2015,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,352
+2015,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,352
+2015,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,,0,352
+2015,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,,0,352
+2015,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.389287044695,1,0
+2015,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.221908868416,1,0
+2015,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,222.51778238114,1,0
+2015,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,265.44331446909,1,0
+2015,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,239.854464419686,1,0
+2015,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,281.279588839312,1,0
+2015,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,221.356119236354,1,0
+2015,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,263.993973944585,1,0
+2015,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.026396368118,1,0
+2015,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,275.360670226896,1,0
+2015,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,214.006802250725,1,0
+2015,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,257.736034840744,1,0
+2015,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,217.454938359755,1,0
+2015,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,267.087772452591,1,0
+2015,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,200.532220351164,1,0
+2015,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,248.401539491499,1,0
+2015,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.756387966228,1,0
+2015,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,280.402113764269,1,0
+2015,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,215.905733652096,1,0
+2015,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,261.73710463399,1,0
+2015,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2015,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2015,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2017,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,229.827309358845,1,0
+2017,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,269.558045735864,1,0
+2017,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,206.832082217861,1,0
+2017,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,254.788829096713,1,0
+2017,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.141713433789,1,0
+2017,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.865413353302,1,0
+2017,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,213.964382238719,1,0
+2017,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,254.127703132417,1,0
+2017,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,243.324488584298,1,0
+2017,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,283.361359178428,1,0
+2017,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,216.741267959118,1,0
+2017,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,262.974676417492,1,0
+2017,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,215.343817075606,1,0
+2017,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,255.492899999272,1,0
+2017,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,197.373434068246,1,0
+2017,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,242.544562553844,1,0
+2017,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.334169291383,1,0
+2017,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,279.683553537754,1,0
+2017,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,217.170333247865,1,0
+2017,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,261.444437856007,1,0
+2017,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,243.874573052789,1,0
+2017,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,287.391188054707,1,0
+2017,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,224.887880359168,1,0
+2017,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,260.292876946748,1,0
+2017,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.807368221742,1,0
+2017,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,275.631569166009,1,0
+2017,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,211.256752083586,1,0
+2017,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,258.880678144345,1,0
+2017,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,230.15045159825,1,0
+2017,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,272.167737523077,1,0
+2017,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,213.382816927602,1,0
+2017,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,258.335371546946,1,0
+2017,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,214.365403904359,1,0
+2017,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,257.216875535501,1,0
+2017,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,196.414819382126,1,0
+2017,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,237.4252368232,1,0
+2017,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.771531408061,1,0
+2017,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,268.193711453791,1,0
+2017,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,201.096129130729,1,134217728
+2017,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,246.402797721473,1,0
+2017,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,228.87433904049,1,0
+2017,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,271.579196318781,1,0
+2017,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,213.897713410323,1,0
+2017,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,258.405661638827,1,0
+2017,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,199.901360724896,1,0
+2017,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,245.585831834624,1,0
+2017,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,181.524085128945,1,0
+2017,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,235.104226182915,1,0
+2017,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,230.79799178181,1,131072
+2017,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,261.971381174002,1,131072
+2017,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,213.000075708522,1,131072
+2017,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,245.507787817809,1,131072
+2017,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,247.501400588803,1,0
+2017,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,275.496604922751,1,0
+2017,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,225.623568867164,1,0
+2017,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,263.191667901992,1,0
+2017,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,230.472523803332,1,0
+2017,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,268.501421335579,1,0
+2017,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,205.892833646715,1,0
+2017,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,248.223959445658,1,0
+2017,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,221.420880918602,1,0
+2017,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,254.618033027006,1,0
+2017,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,202.945813658287,1,0
+2017,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,244.035451149907,1,0
+2017,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,240.025166350474,1,0
+2017,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,276.480519206875,1,0
+2017,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,222.025488766955,1,0
+2017,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,259.772320819297,1,0
+2017,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,244.637992941685,1,0
+2017,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,277.262566576722,1,0
+2017,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,227.228510311518,1,0
+2017,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,264.652643658259,1,0
+2017,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.252172607878,1,0
+2017,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.462671346943,1,0
+2017,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,205.307197649916,1,0
+2017,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,249.170618296039,1,0
+2017,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,238.118947435674,1,0
+2017,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,281.617997668016,1,0
+2017,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,220.365898453327,1,0
+2017,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,266.928549776657,1,0
+2017,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,233.311937787895,1,0
+2017,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,270.838021973765,1,0
+2017,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,220.878866580545,1,0
+2017,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,260.574641842804,1,0
+2017,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.521194646535,1,0
+2017,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.297044529191,1,0
+2017,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,213.244611276396,1,0
+2017,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,257.974019287323,1,0
+2017,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.142941714711,1,0
+2017,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,266.816288290928,1,0
+2017,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,207.484381825511,1,0
+2017,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,254.29995682617,1,0
+2017,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,244.986590287593,1,0
+2017,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.598534393723,1,0
+2017,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,228.917160005009,1,0
+2017,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,261.048667202014,1,0
+2017,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,215.878390829106,1,0
+2017,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,254.24048961551,1,0
+2017,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,195.232833582794,1,0
+2017,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,244.783576701495,1,0
+2017,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,239.722230131194,1,0
+2017,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.842676160565,1,0
+2017,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,221.892902768779,1,0
+2017,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,266.577954235286,1,0
+2017,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,239.162886473073,1,0
+2017,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,281.957554900527,1,0
+2017,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,220.812272480255,1,0
+2017,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,265.329360096521,1,0
+2017,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,229.21685203225,1,0
+2017,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.844981257859,1,0
+2017,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,214.381807921035,1,0
+2017,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,257.970672881103,1,0
+2017,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2017,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2017,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2017,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2017,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,214.326536306497,1,0
+2017,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,260.255967666908,1,0
+2017,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,197.385053904582,1,0
+2017,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,248.369025614635,1,0
+2017,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.446118204713,1,0
+2017,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.808434840426,1,0
+2017,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,221.676379527751,1,0
+2017,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,264.327049003877,1,0
+2017,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,224.707160990341,1,0
+2017,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,256.798348974364,1,0
+2017,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,203.132758279727,1,0
+2017,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,247.676850856474,1,0
+2019,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,229.847758864345,1,0
+2019,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,266.798771097128,1,0
+2019,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,207.527128004481,1,0
+2019,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,248.997339159033,1,0
+2019,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.559029932019,1,0
+2019,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,268.16548034328,1,0
+2019,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,213.604091138638,1,0
+2019,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,255.113581928486,1,0
+2019,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,242.716885892288,1,0
+2019,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.26878915021,1,0
+2019,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,216.558135687191,1,0
+2019,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,257.356801693899,1,0
+2019,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,216.487939034603,1,0
+2019,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,254.053147749066,1,0
+2019,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,192.537981285471,1,0
+2019,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,241.233651704019,1,0
+2019,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.762546881707,1,0
+2019,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,278.774586363268,1,0
+2019,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,213.812741078293,1,0
+2019,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,256.984262937659,1,0
+2019,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,246.214414371118,1,0
+2019,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,288.137443424375,1,0
+2019,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,224.581217371333,1,0
+2019,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,261.48409453372,1,0
+2019,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.494268307733,1,0
+2019,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,275.264123861708,1,0
+2019,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,208.451119256522,1,0
+2019,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,252.855417986713,1,0
+2019,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,234.503755779483,1,0
+2019,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,271.608935101081,1,0
+2019,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,216.274409228561,1,0
+2019,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,255.973568685928,1,0
+2019,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,217.700710566637,1,0
+2019,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,253.143673092314,1,0
+2019,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,196.026761494421,1,0
+2019,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,242.166772008903,1,0
+2019,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.898143871934,1,0
+2019,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.412206016744,1,0
+2019,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,202.711665192015,1,0
+2019,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,241.782913430036,1,0
+2019,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.727009756616,1,0
+2019,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,275.313830860471,1,0
+2019,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,216.875180285745,1,0
+2019,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,256.671119915349,1,0
+2019,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,205.429170456918,1,0
+2019,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,243.843083594965,1,0
+2019,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,182.574147212783,1,0
+2019,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,231.691849826881,1,0
+2019,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,235.284584948994,1,131072
+2019,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,268.585481023406,1,131072
+2019,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,214.472462684113,1,131072
+2019,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,250.905466495744,1,131072
+2019,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,244.154845816304,1,0
+2019,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,274.119821799665,1,0
+2019,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,221.917207973747,1,0
+2019,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,257.783094419013,1,0
+2019,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,233.019917786396,1,0
+2019,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,264.970583733311,1,0
+2019,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,204.036764637157,1,0
+2019,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,242.519298059449,1,0
+2019,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.986134736947,1,0
+2019,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,253.529125607701,1,0
+2019,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,204.12802031303,1,0
+2019,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,242.257382875937,1,0
+2019,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,236.108941994334,1,0
+2019,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,280.320333230812,1,0
+2019,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,218.400854183433,1,0
+2019,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,258.015527654098,1,0
+2019,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,242.229552495192,1,0
+2019,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,276.363635869619,1,0
+2019,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,223.947223875933,1,0
+2019,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,260.532906366013,1,0
+2019,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.328825463302,1,0
+2019,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.065070023094,1,0
+2019,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,204.12744625719,1,0
+2019,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,248.672521146535,1,0
+2019,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.397321832596,1,0
+2019,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.563770056396,1,0
+2019,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,218.172226008408,1,0
+2019,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,264.695664812992,1,0
+2019,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,232.355424760358,1,0
+2019,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,273.326880444098,1,0
+2019,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,213.702710356045,1,0
+2019,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,257.783959994293,1,0
+2019,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.805292524873,1,0
+2019,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.234994470656,1,0
+2019,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,211.662732855069,1,0
+2019,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,254.74055369282,1,0
+2019,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.625880996386,1,0
+2019,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,260.665979473403,1,0
+2019,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,204.913366450083,1,0
+2019,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,247.883043798599,1,0
+2019,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,245.820315417937,1,0
+2019,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,276.128277581857,1,0
+2019,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,224.784954614351,1,0
+2019,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,261.713793880783,1,0
+2019,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,215.263742026337,1,0
+2019,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,252.282736034666,1,0
+2019,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,189.573508947927,1,0
+2019,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,239.830295380384,1,0
+2019,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.526149981042,1,0
+2019,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.001859415618,1,0
+2019,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,220.474059149004,1,0
+2019,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,263.149657191501,1,0
+2019,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.003829218706,1,0
+2019,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,280.986598557657,1,0
+2019,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,219.440029789958,1,0
+2019,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,261.998327054824,1,0
+2019,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,230.818983508824,1,0
+2019,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,272.944159686306,1,0
+2019,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,212.025194667262,1,0
+2019,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,254.413537475074,1,0
+2019,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2019,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2019,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2019,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2019,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,217.147790215384,1,0
+2019,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,256.431075810537,1,0
+2019,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,196.893123072935,1,0
+2019,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,242.871797810864,1,0
+2019,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.228781394071,1,0
+2019,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,282.611034129507,1,0
+2019,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,222.5664712248,1,0
+2019,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,265.60433043169,1,0
+2019,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,228.150779623775,1,0
+2019,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,265.251766121445,1,0
+2019,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,205.263758398655,1,0
+2019,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,248.592081638793,1,0
+2022,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.307124293069,1,0
+2022,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,260.035714851376,1,0
+2022,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,205.058736961061,1,0
+2022,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,248.204388878342,1,0
+2022,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,224.460524235496,1,0
+2022,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,262.623100903313,1,0
+2022,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,205.486944362623,1,0
+2022,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,253.670673713331,1,0
+2022,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,238.640970000312,1,0
+2022,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.017945920898,1,0
+2022,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,220.288418073995,1,0
+2022,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,254.495502485766,1,0
+2022,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,201.049739310381,1,0
+2022,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,245.283397815118,1,0
+2022,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,184.624599917749,1,0
+2022,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,240.811746190665,1,0
+2022,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,226.80514450229,1,0
+2022,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,269.883998855166,1,0
+2022,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,210.496013251196,1,0
+2022,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,254.864116328902,1,0
+2022,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.507460271663,1,0
+2022,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,277.618574063165,1,0
+2022,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,214.935593128088,1,0
+2022,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,257.675715301488,1,0
+2022,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,222.201410549371,1,0
+2022,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,263.028552787497,1,0
+2022,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,205.197399460455,1,0
+2022,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,251.440803398275,1,0
+2022,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,225.273383106289,1,0
+2022,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,266.768897281231,1,0
+2022,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,208.281135326025,1,0
+2022,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,256.225419410082,1,0
+2022,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,202.828630755248,1,0
+2022,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,244.717760326789,1,0
+2022,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,179.543246453956,1,0
+2022,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,235.026562451235,1,0
+2022,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.471806153108,1,0
+2022,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,260.345821772032,1,0
+2022,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,202.609829298351,1,0
+2022,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,241.396493601012,1,0
+2022,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,227.028320605781,1,0
+2022,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.58276013167,1,0
+2022,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,212.166256925248,1,0
+2022,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,254.82689760652,1,0
+2022,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,193.779047431654,1,0
+2022,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,237.574373798344,1,0
+2022,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,176.470076997896,1,0
+2022,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,227.090653354653,1,0
+2022,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,224.079241291638,1,131072
+2022,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,256.882146037188,1,131072
+2022,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,213.512216165683,1,131072
+2022,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,249.225390348709,1,131072
+2022,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,236.831063895321,1,0
+2022,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,269.201696194545,1,0
+2022,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,214.613158572403,1,0
+2022,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,257.939227515185,1,0
+2022,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,225.917330251771,1,0
+2022,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,258.974439267295,1,0
+2022,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,200.465596214256,1,0
+2022,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,241.968437548175,1,0
+2022,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,352
+2022,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,352
+2022,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,352
+2022,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,352
+2022,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,228.944942756475,1,0
+2022,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,270.216594033323,1,0
+2022,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,211.33704161495,1,0
+2022,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,251.941300277715,1,0
+2022,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,240.940099379586,1,0
+2022,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,269.308041534633,1,0
+2022,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,226.45365284109,1,0
+2022,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,258.640843133824,1,0
+2022,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,225.894266354377,1,0
+2022,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.672245551537,1,0
+2022,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,202.537295156831,1,0
+2022,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,246.680192536918,1,0
+2022,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.075790494613,1,0
+2022,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,275.19506288848,1,0
+2022,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,217.777584290905,1,0
+2022,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,261.885979305147,1,0
+2022,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,224.03389444328,1,0
+2022,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,262.620234902328,1,0
+2022,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,210.303601435723,1,0
+2022,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,253.510214994636,1,0
+2022,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,226.555180372609,1,0
+2022,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,266.454801271018,1,0
+2022,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,208.9402038835,1,0
+2022,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,254.942542213873,1,0
+2022,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,219.906370802882,1,0
+2022,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,262.398250084099,1,0
+2022,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,207.111490418189,1,0
+2022,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,257.27769094107,1,0
+2022,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.551545520845,1,0
+2022,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.220504538167,1,0
+2022,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,224.466557120989,1,0
+2022,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,262.074333141766,1,0
+2022,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,206.057927046743,1,0
+2022,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,246.272662111877,1,0
+2022,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,187.498364021527,1,0
+2022,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,239.051083849834,1,0
+2022,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,235.956261835704,1,0
+2022,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.266213337059,1,0
+2022,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,217.494490502989,1,0
+2022,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,260.46922366966,1,0
+2022,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,234.858970982728,1,0
+2022,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.132228606731,1,0
+2022,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,216.113410808617,1,0
+2022,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,259.107725192642,1,0
+2022,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,221.920746368931,1,0
+2022,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,268.898240321509,1,0
+2022,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,210.883799835917,1,0
+2022,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,255.161479920559,1,0
+2022,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,320
+2022,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,320
+2022,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,,0,320
+2022,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,,0,320
+2022,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,209.031627046432,1,0
+2022,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,252.347421186211,1,0
+2022,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,194.8933350005,1,0
+2022,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,241.793253581863,1,0
+2022,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.026118010302,1,0
+2022,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.359016442694,1,0
+2022,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,221.524093716502,1,0
+2022,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,263.573754158038,1,0
+2022,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,216.36861202219,1,0
+2022,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,250.840732280146,1,0
+2022,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,197.4682073818,1,0
+2022,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,242.218972747514,1,0
+2024,XQ,Albuquerque,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.196600973552,1,0
+2024,XQ,Albuquerque,Mathematics,8,All students,All students,TOTAL,1,All students,True,256.285526561125,1,0
+2024,XQ,Albuquerque,Reading,4,All students,All students,TOTAL,1,All students,True,200.847558807118,1,0
+2024,XQ,Albuquerque,Reading,8,All students,All students,TOTAL,1,All students,True,243.874602256388,1,0
+2024,XA,Atlanta,Mathematics,4,All students,All students,TOTAL,1,All students,True,230.014572104268,1,0
+2024,XA,Atlanta,Mathematics,8,All students,All students,TOTAL,1,All students,True,256.261095910216,1,0
+2024,XA,Atlanta,Reading,4,All students,All students,TOTAL,1,All students,True,212.405534276189,1,0
+2024,XA,Atlanta,Reading,8,All students,All students,TOTAL,1,All students,True,251.635325383159,1,0
+2024,XU,Austin,Mathematics,4,All students,All students,TOTAL,1,All students,True,242.141913574724,1,0
+2024,XU,Austin,Mathematics,8,All students,All students,TOTAL,1,All students,True,272.57056235475,1,0
+2024,XU,Austin,Reading,4,All students,All students,TOTAL,1,All students,True,214.323613225904,1,0
+2024,XU,Austin,Reading,8,All students,All students,TOTAL,1,All students,True,253.33633205461,1,0
+2024,XM,Baltimore City,Mathematics,4,All students,All students,TOTAL,1,All students,True,209.432416754337,1,0
+2024,XM,Baltimore City,Mathematics,8,All students,All students,TOTAL,1,All students,True,245.098920665655,1,0
+2024,XM,Baltimore City,Reading,4,All students,All students,TOTAL,1,All students,True,186.220462806873,1,0
+2024,XM,Baltimore City,Reading,8,All students,All students,TOTAL,1,All students,True,240.140210230427,1,0
+2024,XB,Boston,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.011243040806,1,0
+2024,XB,Boston,Mathematics,8,All students,All students,TOTAL,1,All students,True,263.576845319221,1,0
+2024,XB,Boston,Reading,4,All students,All students,TOTAL,1,All students,True,213.585287736026,1,0
+2024,XB,Boston,Reading,8,All students,All students,TOTAL,1,All students,True,249.121311862429,1,0
+2024,XT,Charlotte,Mathematics,4,All students,All students,TOTAL,1,All students,True,240.13833500905,1,0
+2024,XT,Charlotte,Mathematics,8,All students,All students,TOTAL,1,All students,True,275.170662718731,1,0
+2024,XT,Charlotte,Reading,4,All students,All students,TOTAL,1,All students,True,213.534294766291,1,0
+2024,XT,Charlotte,Reading,8,All students,All students,TOTAL,1,All students,True,253.59531974894,1,0
+2024,XC,Chicago,Mathematics,4,All students,All students,TOTAL,1,All students,True,223.363087264493,1,0
+2024,XC,Chicago,Mathematics,8,All students,All students,TOTAL,1,All students,True,265.201542849598,1,0
+2024,XC,Chicago,Reading,4,All students,All students,TOTAL,1,All students,True,202.940495440165,1,0
+2024,XC,Chicago,Reading,8,All students,All students,TOTAL,1,All students,True,254.814671805368,1,0
+2024,XX,Clark County (NV),Mathematics,4,All students,All students,TOTAL,1,All students,True,230.924023975658,1,0
+2024,XX,Clark County (NV),Mathematics,8,All students,All students,TOTAL,1,All students,True,261.706155295911,1,0
+2024,XX,Clark County (NV),Reading,4,All students,All students,TOTAL,1,All students,True,209.901913161295,1,0
+2024,XX,Clark County (NV),Reading,8,All students,All students,TOTAL,1,All students,True,249.97557301384,1,0
+2024,XV,Cleveland,Mathematics,4,All students,All students,TOTAL,1,All students,True,206.330641537626,1,0
+2024,XV,Cleveland,Mathematics,8,All students,All students,TOTAL,1,All students,True,241.71634940093,1,0
+2024,XV,Cleveland,Reading,4,All students,All students,TOTAL,1,All students,True,183.583701228248,1,0
+2024,XV,Cleveland,Reading,8,All students,All students,TOTAL,1,All students,True,231.406731349969,1,0
+2024,XS,Dallas,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.08140681268,1,0
+2024,XS,Dallas,Mathematics,8,All students,All students,TOTAL,1,All students,True,259.336808302336,1,0
+2024,XS,Dallas,Reading,4,All students,All students,TOTAL,1,All students,True,201.999590912489,1,0
+2024,XS,Dallas,Reading,8,All students,All students,TOTAL,1,All students,True,244.167454147569,1,0
+2024,XY,Denver,Mathematics,4,All students,All students,TOTAL,1,All students,True,232.3797719398,1,0
+2024,XY,Denver,Mathematics,8,All students,All students,TOTAL,1,All students,True,263.848582827493,1,0
+2024,XY,Denver,Reading,4,All students,All students,TOTAL,1,All students,True,215.636971167785,1,0
+2024,XY,Denver,Reading,8,All students,All students,TOTAL,1,All students,True,257.576289673354,1,0
+2024,XR,Detroit,Mathematics,4,All students,All students,TOTAL,1,All students,True,199.760753288185,1,0
+2024,XR,Detroit,Mathematics,8,All students,All students,TOTAL,1,All students,True,236.504150107548,1,0
+2024,XR,Detroit,Reading,4,All students,All students,TOTAL,1,All students,True,174.44572634066,1,0
+2024,XR,Detroit,Reading,8,All students,All students,TOTAL,1,All students,True,229.471654217224,1,0
+2024,XW,District of Columbia (DCPS),Mathematics,4,All students,All students,TOTAL,1,All students,True,234.487863487987,1,131072
+2024,XW,District of Columbia (DCPS),Mathematics,8,All students,All students,TOTAL,1,All students,True,259.615234763744,1,131072
+2024,XW,District of Columbia (DCPS),Reading,4,All students,All students,TOTAL,1,All students,True,215.736401656734,1,131072
+2024,XW,District of Columbia (DCPS),Reading,8,All students,All students,TOTAL,1,All students,True,251.748771955307,1,131072
+2024,XE,Duval County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,236.168433868837,1,0
+2024,XE,Duval County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,261.055840536211,1,0
+2024,XE,Duval County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,211.064836098694,1,0
+2024,XE,Duval County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,248.263581360719,1,0
+2024,XZ,Fort Worth (TX),Mathematics,4,All students,All students,TOTAL,1,All students,True,225.728919438292,1,0
+2024,XZ,Fort Worth (TX),Mathematics,8,All students,All students,TOTAL,1,All students,True,252.212704583684,1,0
+2024,XZ,Fort Worth (TX),Reading,4,All students,All students,TOTAL,1,All students,True,198.199710306537,1,0
+2024,XZ,Fort Worth (TX),Reading,8,All students,All students,TOTAL,1,All students,True,237.914516339065,1,0
+2024,XF,Fresno,Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,352
+2024,XF,Fresno,Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,352
+2024,XF,Fresno,Reading,4,All students,All students,TOTAL,1,All students,True,,0,352
+2024,XF,Fresno,Reading,8,All students,All students,TOTAL,1,All students,True,,0,352
+2024,XG,Guilford County (NC),Mathematics,4,All students,All students,TOTAL,1,All students,True,237.43252426552,1,0
+2024,XG,Guilford County (NC),Mathematics,8,All students,All students,TOTAL,1,All students,True,269.006870647669,1,0
+2024,XG,Guilford County (NC),Reading,4,All students,All students,TOTAL,1,All students,True,211.547691684116,1,0
+2024,XG,Guilford County (NC),Reading,8,All students,All students,TOTAL,1,All students,True,252.930376674699,1,0
+2024,XO,Hillsborough County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,239.885354830132,1,0
+2024,XO,Hillsborough County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,266.566983812029,1,0
+2024,XO,Hillsborough County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,218.62169322117,1,0
+2024,XO,Hillsborough County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,253.995598048956,1,0
+2024,XH,Houston,Mathematics,4,All students,All students,TOTAL,1,All students,True,233.078474846002,1,0
+2024,XH,Houston,Mathematics,8,All students,All students,TOTAL,1,All students,True,264.297003362779,1,0
+2024,XH,Houston,Reading,4,All students,All students,TOTAL,1,All students,True,205.907237564458,1,0
+2024,XH,Houston,Reading,8,All students,All students,TOTAL,1,All students,True,246.952070369118,1,0
+2024,IL,Illinois,Mathematics,4,All students,All students,TOTAL,1,All students,True,236.08064733098,1,0
+2024,IL,Illinois,Mathematics,8,All students,All students,TOTAL,1,All students,True,277.416365661062,1,0
+2024,IL,Illinois,Reading,4,All students,All students,TOTAL,1,All students,True,214.249807124294,1,0
+2024,IL,Illinois,Reading,8,All students,All students,TOTAL,1,All students,True,261.61991010845,1,0
+2024,XJ,Jefferson County (KY),Mathematics,4,All students,All students,TOTAL,1,All students,True,227.636046194557,1,0
+2024,XJ,Jefferson County (KY),Mathematics,8,All students,All students,TOTAL,1,All students,True,256.122594052406,1,0
+2024,XJ,Jefferson County (KY),Reading,4,All students,All students,TOTAL,1,All students,True,209.242015476675,1,0
+2024,XJ,Jefferson County (KY),Reading,8,All students,All students,TOTAL,1,All students,True,250.266678997556,1,0
+2024,NL,Large city,Mathematics,4,All students,All students,TOTAL,1,All students,True,231.052841307383,1,0
+2024,NL,Large city,Mathematics,8,All students,All students,TOTAL,1,All students,True,265.780407343181,1,0
+2024,NL,Large city,Reading,4,All students,All students,TOTAL,1,All students,True,208.451742434973,1,0
+2024,NL,Large city,Reading,8,All students,All students,TOTAL,1,All students,True,252.3731633448,1,0
+2024,XL,Los Angeles,Mathematics,4,All students,All students,TOTAL,1,All students,True,225.948539111187,1,0
+2024,XL,Los Angeles,Mathematics,8,All students,All students,TOTAL,1,All students,True,259.670588127803,1,0
+2024,XL,Los Angeles,Reading,4,All students,All students,TOTAL,1,All students,True,206.475883940139,1,0
+2024,XL,Los Angeles,Reading,8,All students,All students,TOTAL,1,All students,True,248.714848472636,1,0
+2024,XI,Miami-Dade,Mathematics,4,All students,All students,TOTAL,1,All students,True,246.47270637371,1,0
+2024,XI,Miami-Dade,Mathematics,8,All students,All students,TOTAL,1,All students,True,267.760675698427,1,0
+2024,XI,Miami-Dade,Reading,4,All students,All students,TOTAL,1,All students,True,218.48765951306,1,0
+2024,XI,Miami-Dade,Reading,8,All students,All students,TOTAL,1,All students,True,255.038411626411,1,0
+2024,XK,Milwaukee,Mathematics,4,All students,All students,TOTAL,1,All students,True,205.258755315221,1,0
+2024,XK,Milwaukee,Mathematics,8,All students,All students,TOTAL,1,All students,True,244.419583176557,1,0
+2024,XK,Milwaukee,Reading,4,All students,All students,TOTAL,1,All students,True,179.005810208273,1,0
+2024,XK,Milwaukee,Reading,8,All students,All students,TOTAL,1,All students,True,239.028853306168,1,0
+2024,NT,National,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.490934055562,1,0
+2024,NT,National,Mathematics,8,All students,All students,TOTAL,1,All students,True,273.833456014299,1,0
+2024,NT,National,Reading,4,All students,All students,TOTAL,1,All students,True,215.044096718576,1,0
+2024,NT,National,Reading,8,All students,All students,TOTAL,1,All students,True,258.049833763416,1,0
+2024,NP,National public,Mathematics,4,All students,All students,TOTAL,1,All students,True,237.304735709431,1,0
+2024,NP,National public,Mathematics,8,All students,All students,TOTAL,1,All students,True,272.232647011559,1,0
+2024,NP,National public,Reading,4,All students,All students,TOTAL,1,All students,True,214.274883563924,1,0
+2024,NP,National public,Reading,8,All students,All students,TOTAL,1,All students,True,256.662789624352,1,0
+2024,XN,New York City,Mathematics,4,All students,All students,TOTAL,1,All students,True,230.06960392695,1,0
+2024,XN,New York City,Mathematics,8,All students,All students,TOTAL,1,All students,True,267.059559292147,1,0
+2024,XN,New York City,Reading,4,All students,All students,TOTAL,1,All students,True,209.131526643502,1,0
+2024,XN,New York City,Reading,8,All students,All students,TOTAL,1,All students,True,254.109276769462,1,0
+2024,YB,Orange County (FL),Mathematics,4,All students,All students,TOTAL,1,All students,True,240.643664553095,1,0
+2024,YB,Orange County (FL),Mathematics,8,All students,All students,TOTAL,1,All students,True,266.072533518617,1,0
+2024,YB,Orange County (FL),Reading,4,All students,All students,TOTAL,1,All students,True,217.694636933451,1,0
+2024,YB,Orange County (FL),Reading,8,All students,All students,TOTAL,1,All students,True,250.543505765986,1,0
+2024,XP,Philadelphia,Mathematics,4,All students,All students,TOTAL,1,All students,True,216.356648709969,1,0
+2024,XP,Philadelphia,Mathematics,8,All students,All students,TOTAL,1,All students,True,252.203658300312,1,0
+2024,XP,Philadelphia,Reading,4,All students,All students,TOTAL,1,All students,True,194.525252823823,1,0
+2024,XP,Philadelphia,Reading,8,All students,All students,TOTAL,1,All students,True,241.718225369083,1,0
+2024,XD,San Diego,Mathematics,4,All students,All students,TOTAL,1,All students,True,238.636495844332,1,0
+2024,XD,San Diego,Mathematics,8,All students,All students,TOTAL,1,All students,True,274.785600936398,1,0
+2024,XD,San Diego,Reading,4,All students,All students,TOTAL,1,All students,True,223.376212558279,1,0
+2024,XD,San Diego,Reading,8,All students,All students,TOTAL,1,All students,True,263.334767891807,1,0
+2024,YA,Shelby County (TN),Mathematics,4,All students,All students,TOTAL,1,All students,True,,0,352
+2024,YA,Shelby County (TN),Mathematics,8,All students,All students,TOTAL,1,All students,True,,0,352
+2024,YA,Shelby County (TN),Reading,4,All students,All students,TOTAL,1,All students,True,,0,352
+2024,YA,Shelby County (TN),Reading,8,All students,All students,TOTAL,1,All students,True,,0,352
