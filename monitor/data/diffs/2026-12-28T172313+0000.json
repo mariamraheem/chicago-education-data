@@ -1,0 +1,963 @@
+{
+  "changed_api_services": [
+    "Maps API",
+    "School Profile API",
+    "School Actions API",
+    "Calendar API",
+    "District API",
+    "Health API",
+    "LSC API"
+  ],
+  "changed_files": [
+    {
+      "category": "District Data",
+      "columns": [
+        "College Enrollment and Persistence 2024 - District Level"
+      ],
+      "columns_error": null,
+      "content_length": "32112",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "etag": "\"1DB20A1131C3200\"",
+      "filename": "metrics_collenrollpersist_citywide_2024.xlsx",
+      "format": "Spreadsheet (xlsx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/district-data/metrics/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:23:15+00:00",
+      "last_modified": "Thu, 17 Oct 2024 14:30:12 GMT",
+      "new_last_modified": "Thu, 17 Oct 2024 14:30:12 GMT",
+      "old_last_modified": "Thu, 17 Oct 2024 14:30:12 GMT",
+      "sheet_names": [
+        "Overview",
+        "Enrollment & Persistence"
+      ],
+      "title_guess": "CW Report",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_collenrollpersist_citywide_2024.xlsx",
+      "year_guess": "2024"
+    },
+    {
+      "category": "District Data",
+      "columns": [
+        "Cohort Graduation and Dropout Rate 2024 -- Citywide"
+      ],
+      "columns_error": null,
+      "content_length": "40713",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "etag": null,
+      "filename": "metrics_cohortgraduationdropoutadjusted_citywide_2017to2024.xlsx",
+      "format": "Spreadsheet (xlsx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/district-data/metrics/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:23:17+00:00",
+      "last_modified": "Thu, 17 Oct 2024 14:30:12 GMT",
+      "new_last_modified": "Thu, 17 Oct 2024 14:30:12 GMT",
+      "old_last_modified": "Thu, 17 Oct 2024 14:30:12 GMT",
+      "sheet_names": [
+        "Overview",
+        "Citywide 5 Year Cohort Rates",
+        "Citywide 4 Year Cohort Rates"
+      ],
+      "title_guess": "CW REPORT",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_cohortgraduationdropoutadjusted_citywide_2017to2024.xlsx",
+      "year_guess": "2024"
+    },
+    {
+      "category": "District Data",
+      "columns": [
+        "One Year Dropout Rate 2024 -- Citywide"
+      ],
+      "columns_error": null,
+      "content_length": "48206",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "etag": "\"1DB20A112839B80\"",
+      "filename": "metrics_oneyeardropoutadjusted_citywide_2011to2024.xlsx",
+      "format": "Spreadsheet (xlsx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/district-data/metrics/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:23:21+00:00",
+      "last_modified": "Thu, 17 Oct 2024 14:30:11 GMT",
+      "new_last_modified": "Thu, 17 Oct 2024 14:30:11 GMT",
+      "old_last_modified": "Thu, 17 Oct 2024 14:30:11 GMT",
+      "sheet_names": [
+        "Overview",
+        "All Students",
+        "Excluding Dropouts In Prior Two"
+      ],
+      "title_guess": "CW Report",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_oneyeardropoutadjusted_citywide_2011to2024.xlsx",
+      "year_guess": "2024"
+    },
+    {
+      "category": "District Data",
+      "columns": [
+        "One Year Dropout Rates for All Grade 9-12 Students",
+        "Dropout Rates",
+        "Number of Students Who Dropped Out",
+        "Total Membership"
+      ],
+      "columns_error": null,
+      "content_length": "41984",
+      "content_type": "application/vnd.ms-excel",
+      "etag": null,
+      "filename": "oneyr_citywide_1999through2014.xls",
+      "format": "Spreadsheet (xls)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/district-data/metrics/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:23:23+00:00",
+      "last_modified": "Fri, 21 Feb 2020 21:49:29 GMT",
+      "new_last_modified": "Fri, 21 Feb 2020 21:49:29 GMT",
+      "old_last_modified": "Fri, 21 Feb 2020 21:49:29 GMT",
+      "sheet_names": [
+        "oneyr_citywide_1999through2014"
+      ],
+      "title_guess": "CW Report",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/oneyr_citywide_1999through2014.xls",
+      "year_guess": "2014"
+    },
+    {
+      "category": "District Data",
+      "columns": [
+        "9th Grade On-Track 2024 -- Citywide"
+      ],
+      "columns_error": null,
+      "content_length": "20729",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "etag": null,
+      "filename": "metrics_9ot_citywide.xlsx",
+      "format": "Spreadsheet (xlsx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/district-data/metrics/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:23:25+00:00",
+      "last_modified": "Mon, 27 Jan 2025 22:33:47 GMT",
+      "new_last_modified": "Mon, 27 Jan 2025 22:33:47 GMT",
+      "old_last_modified": "Mon, 27 Jan 2025 22:33:47 GMT",
+      "sheet_names": [
+        "Overview",
+        "9OT - CITYWIDE"
+      ],
+      "title_guess": "CW REPORT",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/metrics_9ot_citywide.xlsx",
+      "year_guess": ""
+    },
+    {
+      "category": "Policies",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "30357",
+      "content_type": "application/pdf",
+      "etag": null,
+      "filename": "payroll_form1095-c_reissuerequest.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/policies/former-employees/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:25:02+00:00",
+      "last_modified": "Mon, 06 Apr 2020 14:23:35 GMT",
+      "new_last_modified": "Mon, 06 Apr 2020 14:23:35 GMT",
+      "old_last_modified": "Mon, 06 Apr 2020 14:23:35 GMT",
+      "sheet_names": [],
+      "title_guess": "1095-C Reissue Request",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/policies/former-employees/payroll_form1095-c_reissuerequest.pdf",
+      "year_guess": ""
+    },
+    {
+      "category": "District Data",
+      "columns": [
+        "School Code",
+        "School Name",
+        "Category",
+        "Managed By\nNetwork",
+        "Response Rate",
+        "The teacher(s)\nrespect me",
+        "I am comfortable\nsharing my\nconcerns with\nthis teacher(s)",
+        "My child will be\nmore successful\nas an adult\nbecause of this\nteacher(s)",
+        "The teacher(s)\nlets me know\nwhat they are\nworking on in\nclass",
+        "The teacher(s)\ncontacts me\npersonally to\ndiscuss my child\n(strengths,\nweaknesses,\naccomplishments\n, etc.)",
+        "The teacher(s)\nprovides\nsuggestions for\nhow to support\nmy child in\nschool",
+        "The office staff\ngreets visitors\nwarmly",
+        "The support staff\n(custodians,\nclerks, cafeteria\nstaff, security)\nseem to care\nabout the\nstudents",
+        "The school\ninvites me to\nmeetings and\nspecial school\nevents",
+        "I know what the\nimportant issues\nare in the school",
+        "I have\nopportunities to\nparticipate in\nmaking decisions\nthat affect the\nwhole school\ncommunity.",
+        "Bullying is not a\nproblem at this\nschool",
+        "My child is safe\ngoing to and from\nschool",
+        "My child is safe\nat this school",
+        "My child feels like\nthey are a part of\na community at\nthis school",
+        "My child's social\nand emotional\nneeds are met at\nthis school",
+        "The school's\npolicies and\nprograms reflect\nthe diversity of\nthe families in the\ncommunity",
+        "Students and\nparents are\ntreated fairly\nregardless of\nsocial or cultural\nbackground",
+        "There are many\ndifferent ways I\ncan be involved\nwith the school\n(for example:\nvolunteering,\nassisting in the\nclassroom,\nfundraising, etc.)",
+        "Your child's\nclassroom",
+        "Access to\ntechnology (for\nexample:\ncomputers,\niPads, etc.)",
+        "Gym",
+        "Food services \nnutritious meals",
+        "Overall\ncleanliness of the\nschool",
+        "Chicago Public\nSchools is\nmoving in a\npositive direction",
+        "My child(ren) is\nbeing prepared\nfor many types of\nopportunities\nafter graduating\nhigh school",
+        "My child(ren)'s\ncurrent learning\nneeds are met by\nChicago Public\nSchools",
+        "I feel informed\nabout resources\nto help me find\nthe best school\nfor my child(ren)",
+        "GoCPS has\nimproved the\napplication\nprocess for\nChicago Public\nSchools",
+        "Children in my\ncommunity have\naccess to quality\neducation\nthrough Chicago\nPublic Schools",
+        "How likely are\nyou to\nrecommend this\nschool?"
+      ],
+      "columns_error": null,
+      "content_length": "40842",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "etag": null,
+      "filename": "parent_survey_summary_2024_nice.xlsx",
+      "format": "Spreadsheet (xlsx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/surveys/parent-guardian-survey-school-culture-climate/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:25:14+00:00",
+      "last_modified": "Wed, 19 Mar 2025 18:01:55 GMT",
+      "new_last_modified": "Wed, 19 Mar 2025 18:01:55 GMT",
+      "old_last_modified": "Wed, 19 Mar 2025 18:01:55 GMT",
+      "sheet_names": [
+        "Parent_Survey_Summary_2024.csv"
+      ],
+      "title_guess": "School Level",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/my-voice-my-school-surveys/parent_survey_summary_2024_nice.xlsx",
+      "year_guess": "2024"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "55940",
+      "content_type": "application/pdf",
+      "etag": null,
+      "filename": "cultivate-parent-notification-110223.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/surveys/cultivate-survey/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:25:23+00:00",
+      "last_modified": "Fri, 08 Mar 2024 17:48:06 GMT",
+      "new_last_modified": "Fri, 08 Mar 2024 17:48:06 GMT",
+      "old_last_modified": "Fri, 08 Mar 2024 17:48:06 GMT",
+      "sheet_names": [],
+      "title_guess": "read the parent letter",
+      "url": "https://www.cps.edu/globalassets/cps-pages/initiatives/cultivate-survey/cultivate-parent-notification-110223.pdf",
+      "year_guess": ""
+    },
+    {
+      "category": "Finance",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "63617",
+      "content_type": "application/pdf",
+      "etag": "\"1DAD1465DA71D80\"",
+      "filename": "cps_orgchart_070324.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/finance/budget/budget-2025/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:26:28+00:00",
+      "last_modified": "Mon, 08 Jul 2024 14:51:51 GMT",
+      "new_last_modified": "Mon, 08 Jul 2024 14:51:51 GMT",
+      "old_last_modified": "Mon, 08 Jul 2024 14:51:51 GMT",
+      "sheet_names": [],
+      "title_guess": "ORGANIZATIONAL CHART",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/finance/budget/budget-2025/docs/cps_orgchart_070324.pdf",
+      "year_guess": "2025"
+    },
+    {
+      "category": "Finance",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "57706",
+      "content_type": "application/pdf",
+      "etag": "\"1D63B40DE728080\"",
+      "filename": "appendixc.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/finance/budget/budget-2016/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:27:06+00:00",
+      "last_modified": "Fri, 05 Jun 2020 13:54:45 GMT",
+      "new_last_modified": "Fri, 05 Jun 2020 13:54:45 GMT",
+      "old_last_modified": "Fri, 05 Jun 2020 13:54:45 GMT",
+      "sheet_names": [],
+      "title_guess": "Appendix C - Budget Process",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/finance/budget/budget-2016/appendixc.pdf",
+      "year_guess": "2016"
+    },
+    {
+      "category": "Finance",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "61718",
+      "content_type": "application/pdf",
+      "etag": "\"1D61413B190CF80\"",
+      "filename": "attachment3_revenuesexpenditureschanges_generaloperatingfunds.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/finance/budget/budget-2013/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:27:21+00:00",
+      "last_modified": "Thu, 16 Apr 2020 17:23:07 GMT",
+      "new_last_modified": "Thu, 16 Apr 2020 17:23:07 GMT",
+      "old_last_modified": "Thu, 16 Apr 2020 17:23:07 GMT",
+      "sheet_names": [],
+      "title_guess": "General Operating Funds, Statement of Revenues, Expenditures and Changes in Fund Balance",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/finance/budget/budget-2013/attachment3_revenuesexpenditureschanges_generaloperatingfunds.pdf",
+      "year_guess": "2013"
+    },
+    {
+      "category": "Finance",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "61490",
+      "content_type": "application/pdf",
+      "etag": "\"1D61413B190CF80\"",
+      "filename": "attachment4_revenuesexpenditureschanges_generalfund.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/finance/budget/budget-2013/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:27:22+00:00",
+      "last_modified": "Thu, 16 Apr 2020 17:23:07 GMT",
+      "new_last_modified": "Thu, 16 Apr 2020 17:23:07 GMT",
+      "old_last_modified": "Thu, 16 Apr 2020 17:23:07 GMT",
+      "sheet_names": [],
+      "title_guess": "General Fund, Statement of Revenues, Expenditures and Changes in Fund Balance",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/finance/budget/budget-2013/attachment4_revenuesexpenditureschanges_generalfund.pdf",
+      "year_guess": "2013"
+    },
+    {
+      "category": "Finance",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "57167",
+      "content_type": "application/pdf",
+      "etag": "\"1D5E128E25D3B80\"",
+      "filename": "june29-budgetletter.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/finance/budget/budget-2011/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:27:39+00:00",
+      "last_modified": "Tue, 11 Feb 2020 22:16:19 GMT",
+      "new_last_modified": "Tue, 11 Feb 2020 22:16:19 GMT",
+      "old_last_modified": "Tue, 11 Feb 2020 22:16:19 GMT",
+      "sheet_names": [],
+      "title_guess": "CEO Ron Huberman's letter to CPS employees",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/finance/budget/budget-2011/june29-budgetletter.pdf",
+      "year_guess": "2011"
+    },
+    {
+      "category": "Finance",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "60399",
+      "content_type": "application/pdf",
+      "etag": "\"1D5DDF96F3A8900\"",
+      "filename": "definitions.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/finance/capital-plan/capital-plan-fy2013/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:28:16+00:00",
+      "last_modified": "Fri, 07 Feb 2020 20:59:06 GMT",
+      "new_last_modified": "Fri, 07 Feb 2020 20:59:06 GMT",
+      "old_last_modified": "Fri, 07 Feb 2020 20:59:06 GMT",
+      "sheet_names": [],
+      "title_guess": "Definitions",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/finance/capital-plan/capital-plan-fy2013/definitions.pdf",
+      "year_guess": "2013"
+    },
+    {
+      "category": "Finance",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "60399",
+      "content_type": "application/pdf",
+      "etag": "\"1D5E0237E9D1A80\"",
+      "filename": "definitions.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/finance/capital-plan/capital-plan-fy2013-supplemental-capital-budget/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:28:19+00:00",
+      "last_modified": "Mon, 10 Feb 2020 15:05:13 GMT",
+      "new_last_modified": "Mon, 10 Feb 2020 15:05:13 GMT",
+      "old_last_modified": "Mon, 10 Feb 2020 15:05:13 GMT",
+      "sheet_names": [],
+      "title_guess": "Definitions",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/finance/capital-plan/capital-plan-fy2013-supplemental-capital-budget/definitions.pdf",
+      "year_guess": "2013"
+    },
+    {
+      "category": "Finance",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "45579",
+      "content_type": "application/pdf",
+      "etag": null,
+      "filename": "capitalbudgetbasics.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/finance/capital-plan/capital-plan-fy2013-supplemental-capital-budget/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:28:20+00:00",
+      "last_modified": "Mon, 10 Feb 2020 15:05:13 GMT",
+      "new_last_modified": "Mon, 10 Feb 2020 15:05:13 GMT",
+      "old_last_modified": "Mon, 10 Feb 2020 15:05:13 GMT",
+      "sheet_names": [],
+      "title_guess": "Budget Basics",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/finance/capital-plan/capital-plan-fy2013-supplemental-capital-budget/capitalbudgetbasics.pdf",
+      "year_guess": "2013"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "44390",
+      "content_type": "application/pdf",
+      "etag": null,
+      "filename": "april-23rd-lscab-meeting-minutes.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/local-school-councils/local-school-council-advisory-board/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:28:30+00:00",
+      "last_modified": "Mon, 21 Oct 2024 19:24:25 GMT",
+      "new_last_modified": "Mon, 21 Oct 2024 19:24:25 GMT",
+      "old_last_modified": "Mon, 21 Oct 2024 19:24:25 GMT",
+      "sheet_names": [],
+      "title_guess": "Minutes",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/local-school-councils-lscs/local-school-council-advisory-board/2024/april-23rd-lscab-meeting-minutes.pdf",
+      "year_guess": "2024"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "63431",
+      "content_type": "application/pdf",
+      "etag": "\"1DA2D2595BBBE80\"",
+      "filename": "october-16-2023--lscab-meeting-minutes-11.12.23-.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/local-school-councils/local-school-council-advisory-board/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:28:35+00:00",
+      "last_modified": "Tue, 12 Dec 2023 18:04:01 GMT",
+      "new_last_modified": "Tue, 12 Dec 2023 18:04:01 GMT",
+      "old_last_modified": "Tue, 12 Dec 2023 18:04:01 GMT",
+      "sheet_names": [],
+      "title_guess": "Minutes",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/local-school-councils-lscs/october-16-2023--lscab-meeting-minutes-11.12.23-.pdf",
+      "year_guess": "2023"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "59856",
+      "content_type": "application/pdf",
+      "etag": null,
+      "filename": "draft_english_spanish_lscab_january_2021_minutes.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/local-school-councils/local-school-council-advisory-board/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:28:57+00:00",
+      "last_modified": "Fri, 16 Apr 2021 17:50:18 GMT",
+      "new_last_modified": "Fri, 16 Apr 2021 17:50:18 GMT",
+      "old_last_modified": "Fri, 16 Apr 2021 17:50:18 GMT",
+      "sheet_names": [],
+      "title_guess": "Minutes",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/local-school-councils-lscs/draft_english_spanish_lscab_january_2021_minutes.pdf",
+      "year_guess": "2021"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "10500",
+      "content_type": "application/pdf",
+      "etag": "\"1D61A6708775400\"",
+      "filename": "lscab-meeting-091619-minutes.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/local-school-councils/local-school-council-advisory-board/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:29:04+00:00",
+      "last_modified": "Fri, 24 Apr 2020 18:34:48 GMT",
+      "new_last_modified": "Fri, 24 Apr 2020 18:34:48 GMT",
+      "old_last_modified": "Fri, 24 Apr 2020 18:34:48 GMT",
+      "sheet_names": [],
+      "title_guess": "Monday, September 16 - Minutes",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/local-school-councils-lscs/local-school-council-advisory-board/lscab-meeting-091619-minutes.pdf",
+      "year_guess": ""
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "43507",
+      "content_type": "application/pdf",
+      "etag": null,
+      "filename": "lsc-form-28-26-english-certification-of-results.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/local-school-councils/lsc-elections/parent-community-staff/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:29:14+00:00",
+      "last_modified": "Sun, 19 Oct 2025 20:22:18 GMT",
+      "new_last_modified": "Sun, 19 Oct 2025 20:22:18 GMT",
+      "old_last_modified": "Sun, 19 Oct 2025 20:22:18 GMT",
+      "sheet_names": [],
+      "title_guess": "English",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/local-school-councils-lscs/lsc-elections/2026/lsc-form-28-26-english-certification-of-results.pdf",
+      "year_guess": "2026"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "51585",
+      "content_type": "application/pdf",
+      "etag": "\"1DAC1B3D2281580\"",
+      "filename": "recap-of-public-bargaining-session-on-green-school-initiatives-.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/labor-relations/labor-updates/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:29:33+00:00",
+      "last_modified": "Tue, 18 Jun 2024 19:15:03 GMT",
+      "new_last_modified": "Tue, 18 Jun 2024 19:15:03 GMT",
+      "old_last_modified": "Tue, 18 Jun 2024 19:15:03 GMT",
+      "sheet_names": [],
+      "title_guess": "Recap of June 14, 2024 meeting",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/labor-relations/recap-of-public-bargaining-session-on-green-school-initiatives-.pdf",
+      "year_guess": "2024"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "61519",
+      "content_type": "application/pdf",
+      "etag": "\"1DAB6B83D53F100\"",
+      "filename": "mediaconsentformandrelease_english_9-2.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/departments/office-of-communications/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:29:39+00:00",
+      "last_modified": "Tue, 04 Jun 2024 19:48:58 GMT",
+      "new_last_modified": "Tue, 04 Jun 2024 19:48:58 GMT",
+      "old_last_modified": "Tue, 04 Jun 2024 19:48:58 GMT",
+      "sheet_names": [],
+      "title_guess": "English",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/department-directory/office-of-communications/mediaconsentformandrelease_english_9-2.pdf",
+      "year_guess": ""
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "31957",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "etag": null,
+      "filename": "2022-rfp-completeness-checklist-tier-iv.docx",
+      "format": "Document (docx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2022-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:30:04+00:00",
+      "last_modified": "Wed, 22 Dec 2021 20:08:11 GMT",
+      "new_last_modified": "Wed, 22 Dec 2021 20:08:11 GMT",
+      "old_last_modified": "Wed, 22 Dec 2021 20:08:11 GMT",
+      "sheet_names": [],
+      "title_guess": "COMPLETENESS CHECKLIST (TIER IV)",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2022-request-for-proposal-to-open-a-new-school/application-and-support-material/2022-rfp-completeness-checklist-tier-iv.docx",
+      "year_guess": "2022"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [
+        "School Name"
+      ],
+      "columns_error": null,
+      "content_length": "30208",
+      "content_type": "application/vnd.ms-excel",
+      "etag": "\"1D65488F2373C80\"",
+      "filename": "sourcesandusesreporttemplate.xls",
+      "format": "Spreadsheet (xls)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2022-request-for-proposal-to-open-a-new-school/",
+        "https://www.cps.edu/about/non-district-school-management/2020-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:30:05+00:00",
+      "last_modified": "Tue, 07 Jul 2020 18:03:41 GMT",
+      "new_last_modified": "Tue, 07 Jul 2020 18:03:41 GMT",
+      "old_last_modified": "Tue, 07 Jul 2020 18:03:41 GMT",
+      "sheet_names": [
+        "S&U"
+      ],
+      "title_guess": "SOURCES AND USES REPORT",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2020-request-for-proposal-to-open-a-new-school/sourcesandusesreporttemplate.xls",
+      "year_guess": "2020"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "13688",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "etag": null,
+      "filename": "fy22-el-title-iii-chartercontractschools-final-am.docx",
+      "format": "Document (docx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2022-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:30:07+00:00",
+      "last_modified": "Wed, 22 Dec 2021 20:10:17 GMT",
+      "new_last_modified": "Wed, 22 Dec 2021 20:10:17 GMT",
+      "old_last_modified": "Wed, 22 Dec 2021 20:10:17 GMT",
+      "sheet_names": [],
+      "title_guess": "FY21 FEDERAL TITLE III OVERVIEW & FAQ",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2022-request-for-proposal-to-open-a-new-school/application-and-support-material/fy22-el-title-iii-chartercontractschools-final-am.docx",
+      "year_guess": "2022"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "60908",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "etag": null,
+      "filename": "2021-rfp-completeness-checklist_tier-ii.docx",
+      "format": "Document (docx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2021-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:30:13+00:00",
+      "last_modified": "Wed, 30 Dec 2020 22:07:50 GMT",
+      "new_last_modified": "Wed, 30 Dec 2020 22:07:50 GMT",
+      "old_last_modified": "Wed, 30 Dec 2020 22:07:50 GMT",
+      "sheet_names": [],
+      "title_guess": "COMPLETENESS CHECKLIST (TIER II)",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2021-request-for-proposal-to-open-a-new-school/2021-rfp-completeness-checklist_tier-ii.docx",
+      "year_guess": "2021"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [
+        "School Name",
+        "St. Ambrose"
+      ],
+      "columns_error": null,
+      "content_length": "48640",
+      "content_type": "application/vnd.ms-excel",
+      "etag": "\"1D6AC1BBF71A980\"",
+      "filename": "chicago-prep-middle-school---appendix-1.2---sources-and-uses-of-funds-report5ya0achicagpreparmiddleschool.xls",
+      "format": "Spreadsheet (xls)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2020-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:30:34+00:00",
+      "last_modified": "Tue, 27 Oct 2020 04:43:43 GMT",
+      "new_last_modified": "Tue, 27 Oct 2020 04:43:43 GMT",
+      "old_last_modified": "Tue, 27 Oct 2020 04:43:43 GMT",
+      "sheet_names": [
+        "S&U"
+      ],
+      "title_guess": "Appendix 1.2: Sources and Uses of Funds Report",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2020-request-for-proposal-to-open-a-new-school/chicago-prep-middle-school---appendix-1.2---sources-and-uses-of-funds-report5ya0achicagpreparmiddleschool.xls",
+      "year_guess": "2020"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "15233",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "etag": null,
+      "filename": "chicago-prep-middle-school---executive-summarykiezchicagpreparmiddleschool.docx",
+      "format": "Document (docx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2020-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:30:35+00:00",
+      "last_modified": "Tue, 27 Oct 2020 07:17:25 GMT",
+      "new_last_modified": "Tue, 27 Oct 2020 07:17:25 GMT",
+      "old_last_modified": "Tue, 27 Oct 2020 07:17:25 GMT",
+      "sheet_names": [],
+      "title_guess": "Executive Summary",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2020-request-for-proposal-to-open-a-new-school/chicago-prep-middle-school---executive-summarykiezchicagpreparmiddleschool.docx",
+      "year_guess": "2020"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [
+        "Name of School"
+      ],
+      "columns_error": null,
+      "content_length": "43034",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "etag": null,
+      "filename": "2020-21-school-calendar-template-.xlsx",
+      "format": "Spreadsheet (xlsx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2019-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:30:55+00:00",
+      "last_modified": "Tue, 07 Jul 2020 18:28:25 GMT",
+      "new_last_modified": "Tue, 07 Jul 2020 18:28:25 GMT",
+      "old_last_modified": "Tue, 07 Jul 2020 18:28:25 GMT",
+      "sheet_names": [
+        "Calendar Template",
+        "HS Bell Sched",
+        "Elem Bell Sched",
+        "Codes"
+      ],
+      "title_guess": "School Calendar Template 2020\u20132021",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2019-request-for-proposal-to-open-a-new-school/2020-21-school-calendar-template-.xlsx",
+      "year_guess": "2021"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "53760",
+      "content_type": "application/msword",
+      "etag": "\"1D6548FF4E96000\"",
+      "filename": "charterschoolproposalassurancestatement_2019.doc",
+      "format": "Document (doc)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2019-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:30:56+00:00",
+      "last_modified": "Tue, 07 Jul 2020 18:53:52 GMT",
+      "new_last_modified": "Tue, 07 Jul 2020 18:53:52 GMT",
+      "old_last_modified": "Tue, 07 Jul 2020 18:53:52 GMT",
+      "sheet_names": [],
+      "title_guess": "Charter School Assurances Statement",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2019-request-for-proposal-to-open-a-new-school/charterschoolproposalassurancestatement_2019.doc",
+      "year_guess": "2019"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [
+        "School Name"
+      ],
+      "columns_error": null,
+      "content_length": "35840",
+      "content_type": "application/vnd.ms-excel",
+      "etag": "\"1D653AD584E9180\"",
+      "filename": "sourcesandusesreport.xls",
+      "format": "Spreadsheet (xls)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2018-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:31:03+00:00",
+      "last_modified": "Mon, 06 Jul 2020 15:51:43 GMT",
+      "new_last_modified": "Mon, 06 Jul 2020 15:51:43 GMT",
+      "old_last_modified": "Mon, 06 Jul 2020 15:51:43 GMT",
+      "sheet_names": [
+        "S&U"
+      ],
+      "title_guess": "Sources and Uses Report",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2018-request-for-proposal-to-open-a-new-school/sourcesandusesreport.xls",
+      "year_guess": "2018"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "49152",
+      "content_type": "application/msword",
+      "etag": "\"1D653AD584E9180\"",
+      "filename": "fy19_el_tbe_tpi_charterscontractschools.doc",
+      "format": "Document (doc)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/non-district-school-management/2018-request-for-proposal-to-open-a-new-school/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:31:05+00:00",
+      "last_modified": "Mon, 06 Jul 2020 15:51:43 GMT",
+      "new_last_modified": "Mon, 06 Jul 2020 15:51:43 GMT",
+      "old_last_modified": "Mon, 06 Jul 2020 15:51:43 GMT",
+      "sheet_names": [],
+      "title_guess": "FY19 State TBE/TPI Overview & FAQ",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/non-district-school-management/2018-request-for-proposal-to-open-a-new-school/fy19_el_tbe_tpi_charterscontractschools.doc",
+      "year_guess": "2018"
+    },
+    {
+      "category": "globalassets > cps-pages",
+      "columns": [],
+      "columns_error": null,
+      "content_length": "26862",
+      "content_type": "application/pdf",
+      "etag": "\"1DC4A79A42A3500\"",
+      "filename": "final_2025-26-independent-hearing-officers-list.pdf",
+      "format": "PDF",
+      "found_on_pages": [
+        "https://www.cps.edu/about/school-transitions/school-actions/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:31:11+00:00",
+      "last_modified": "Fri, 31 Oct 2025 15:18:42 GMT",
+      "new_last_modified": "Fri, 31 Oct 2025 15:18:42 GMT",
+      "old_last_modified": "Fri, 31 Oct 2025 15:18:42 GMT",
+      "sheet_names": [],
+      "title_guess": "INDEPENDENT HEARING OFFICERS",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/school-actions/final_2025-26-independent-hearing-officers-list.pdf",
+      "year_guess": "2025"
+    }
+  ],
+  "new_files": [
+    {
+      "category": "District Data",
+      "columns": [
+        "School Code",
+        "Managed by Network",
+        "School",
+        "rate",
+        "The teacher(s) respect me",
+        "I am comfortable sharing my concerns with this teacher(s)",
+        "My child will be more successful as an adult because of this teacher(s)",
+        "The teacher(s) lets me know what they are working on in class",
+        "The teacher(s) contacts me personally to discuss my child (strengths,weaknesses,accomplishments, etc.)",
+        "The teacher(s) provides suggestions for how to support my child in school",
+        "The office staff greets visitors warmly",
+        "The support staff (custodians, clerks, cafeteria staff, security) seem to care about the students",
+        "The school invites me to meetings and special school events",
+        "I know what the important issues are in the school",
+        "I have opportunities to participate in making decisions that affect the whole school community.",
+        "Bullying is not a problem at this school",
+        "My child is safe going to and from school",
+        "My child is safe at this school",
+        "My child feels like they are a part of a community at this school",
+        "My child's social and emotional needs are met at this school",
+        "The school's policies and programs reflect the diversity of the families in the community",
+        "Students and parents are treated fairly regardless of social or cultural background",
+        "There are many different ways I can be involved with the school (for example: volunteering, assisting in the classroom, fundraising, etc.)",
+        "Your child's classroom",
+        "Access to technology (for example: computers, iPads, etc.)",
+        "Gym",
+        "Food services / nutritious meals",
+        "Overall cleanliness of the school",
+        "Chicago Public Schools is moving in a positive direction",
+        "My child(ren) is being prepared for many types of opportunities after graduating high school",
+        "My child(ren)'s current learning needs are met by Chicago Public Schools",
+        "I feel informed about resources to help me find the best school for my child(ren)",
+        "Children in my community have access to quality education through Chicago Public Schools",
+        "When parents are looking for a great school for their child: How likely are you to recommend this school?"
+      ],
+      "columns_error": null,
+      "content_length": "46881",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "etag": "\"1DD916DFCD0FB80\"",
+      "filename": "parent-survey-averages-sy26.xlsx",
+      "format": "Spreadsheet (xlsx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/surveys/parent-guardian-survey-school-culture-climate/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:25:12+00:00",
+      "last_modified": "Mon, 21 Dec 2026 17:09:07 GMT",
+      "sheet_names": [
+        "Parent Survey Averages SY26",
+        "School Level Data SY26"
+      ],
+      "title_guess": "SCHOOL LEVEL",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/my-voice-my-school-surveys/parent-survey-averages-sy26.xlsx",
+      "year_guess": ""
+    },
+    {
+      "category": "District Data",
+      "columns": [
+        "What items are included in each measure?"
+      ],
+      "columns_error": null,
+      "content_length": "46749",
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "etag": null,
+      "filename": "parent-survey-averages-sy25_nice.xlsx",
+      "format": "Spreadsheet (xlsx)",
+      "found_on_pages": [
+        "https://www.cps.edu/about/surveys/parent-guardian-survey-school-culture-climate/"
+      ],
+      "http_error": null,
+      "last_checked": "2026-12-28T17:25:13+00:00",
+      "last_modified": "Mon, 21 Dec 2026 16:59:26 GMT",
+      "sheet_names": [
+        "Measures",
+        "School Level Data SY25",
+        "Parent Survey Averages SY25"
+      ],
+      "title_guess": "SCHOOL LEVEL",
+      "url": "https://www.cps.edu/globalassets/cps-pages/about-cps/district-data/metrics/my-voice-my-school-surveys/parent-survey-averages-sy25_nice.xlsx",
+      "year_guess": ""
+    }
+  ],
+  "new_google_docs": [],
+  "removed_files": [
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/2022-north-river-final-report-pg-49-executed.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/2022-north-river-final-report.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/meeting1_proposaltomergejennerandogdenproposal.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nextleveljocscfinalreport.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl-community-meeting-note-catcher-11.10.20.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl-community-meeting-note-catcher-11.11.20.docx.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl-community-meeting-note-catcher-11.12.20.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl-community-meeting-note-catcher-crown-academy-of-fine-arts.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl-community-meeting-note-catcher_lawndale-community-academy-10.14.20.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl-community-meeting-note-catcher_sumner-math--science-10_15_2020.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl-community-meetings-november-presentation.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl-community-meetings-presentation.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nl_community_meetings_presentation.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/north-river-meeting-summary-1.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/north-river-meeting-summary-2.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/nr-colocation-virtual-public-hearing.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/transition_ogdenjennercommunitymeeting_031817.pdf",
+    "https://www.cps.edu/globalassets/cps-pages/about-cps/school-transitions/community-submitted-proposals/transition_ogdenjennercommunitymeeting_042517.pdf"
+  ],
+  "removed_google_docs": [
+    "https://drive.google.com/file/d/1-R3fyfC1TyJg2d5owonmfHULWHKl-Yc6/view",
+    "https://drive.google.com/file/d/1AnYe7rj6xBy1NyJ-4AZn7RprPB3-gs66/view",
+    "https://drive.google.com/file/d/1k1NHem8tUWECMHeU6as8hSLUIAMv-ffc/view"
+  ],
+  "scan_time": "2026-12-28T17:23:13+00:00"
+}
