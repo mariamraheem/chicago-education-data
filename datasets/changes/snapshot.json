@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T11:05:34Z",
+ "checked_at": "2027-01-02T16:03:08Z",
  "files": {
   "budget/data/clean/_column_report.csv": {
    "bytes": 28135,
@@ -451,6 +451,20 @@
    "rows": 215,
    "sha256": "2644b39682fa001e427d86271572cf9157544158cd022c5f57642a702812bd4c"
   },
+  "enrollment/data/clean/enrollment_network_race_aggregates_01012027.csv": {
+   "bytes": 184591,
+   "columns": [
+    "Year",
+    "Network",
+    "Total",
+    "Race",
+    "No",
+    "Pct",
+    "Race_clean"
+   ],
+   "rows": 2451,
+   "sha256": "01af9305fdb45c803687a9ec6f1368fbc67c9f8e91d1280ab3cc97231163e93b"
+  },
   "enrollment/data/clean/enrollment_network_race_aggregates_08182026.csv": {
    "bytes": 168732,
    "columns": [
@@ -520,6 +534,16 @@
    ],
    "rows": 2451,
    "sha256": "01af9305fdb45c803687a9ec6f1368fbc67c9f8e91d1280ab3cc97231163e93b"
+  },
+  "enrollment/data/clean/enrollment_race_aggregates_01012027.csv": {
+   "bytes": 2291,
+   "columns": [
+    "Race",
+    "Count",
+    "Year"
+   ],
+   "rows": 82,
+   "sha256": "abdb5c72b9ef94e909bc7e5e9f79566be815063e173290d8539094f6d59a8f43"
   },
   "enrollment/data/clean/enrollment_race_aggregates_08182026.csv": {
    "bytes": 2245,
@@ -859,6 +883,54 @@
    "rows": 112112,
    "sha256": "4c3ff8543dd4ef03d237ca8ec27dfb4ded4b0f6806b11b2fcb0294a390fa5add"
   },
+  "naep/data/clean/naep_scores_long.csv": {
+   "bytes": 3977153,
+   "columns": [
+    "year",
+    "jurisdiction_code",
+    "jurisdiction",
+    "subject",
+    "grade",
+    "group_type",
+    "group",
+    "api_variable",
+    "api_value",
+    "api_label",
+    "recognized_group",
+    "average_scale_score",
+    "is_displayable",
+    "error_flag"
+   ],
+   "rows": 36608,
+   "sha256": "cc394cc17d7a09a6188191caf77e005dbe560442b252ddf067bbb4bde2892218"
+  },
+  "naep/data/clean/naep_scores_wide.csv": {
+   "bytes": 277225,
+   "columns": [
+    "Year",
+    "Jurisdiction",
+    "Subject",
+    "Grade",
+    "All students",
+    "White",
+    "Black",
+    "Hispanic",
+    "Asian/Pacific Islander",
+    "American Indian/Alaska Native",
+    "Two or more races",
+    "Male",
+    "Female",
+    "Economically disadvantaged",
+    "Not economically disadvantaged",
+    "Information not available",
+    "ELL",
+    "Not ELL",
+    "Identified as students with disabilities",
+    "Not identified as students with disabilities"
+   ],
+   "rows": 1138,
+   "sha256": "e0b253d19654af22fd12ab4a822b901f239eaaef3150c1fe9dde9575ceaefe67"
+  },
   "reference/geo/community_areas.geojson": {
    "bytes": 1210188,
    "sha256": "fd2f2e90709bec6b04f6c1355c2f31c1d54c4771c206fcdda1fca5ff74b01903"
@@ -896,10 +968,15 @@
    "bytes": 19829,
    "sha256": "10128cd19a346910b55d7d4731c7ee8765d24068e56f70461954c67863d9a95e"
   },
-  "yrbs/data/clean/yrbs_microdata_1991_2025.parquet": {
-   "bytes": 265,
-   "lfs_pointer": true,
-   "sha256": "c04f2daecedd789a39ea8fbe1cb84a4a8d406b913adae18efd42957373831119"
+  "reference/schools/school_rcdts_crosswalk.csv": {
+   "bytes": 216003,
+   "columns": [
+    "schoolID",
+    "rcdts",
+    "year"
+   ],
+   "rows": 7729,
+   "sha256": "80801474ba06920a3aa2f69100f3693858e722d4d31c68cc672a1c86d49b765d"
   },
   "yrbs/data/clean/yrbs_microdata_chicago.csv": {
    "bytes": 13455888,
